@@ -1,18 +1,15 @@
 ---
 name: sentry-performance-tracing
 description: |
-  Execute set up performance monitoring and distributed tracing with Sentry.
-  Use when implementing performance tracking, tracing requests,
-  or monitoring application performance.
-  Trigger with phrases like "sentry performance", "sentry tracing",
-  "sentry APM", "monitor performance sentry".
+  Execute set up performance monitoring and distributed tracing with sentry. use when implementing performance tracking, tracing requests, or monitoring application performance. trigger with phrases like "sentry performance", "sentry tracing", "sent...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Performance Tracing
+
+This skill provides automated assistance for sentry performance tracing tasks.
 
 ## Prerequisites
 - Sentry SDK installed

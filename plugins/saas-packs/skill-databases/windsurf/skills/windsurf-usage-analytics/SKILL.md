@@ -1,16 +1,15 @@
 ---
-name: "windsurf-usage-analytics"
+name: windsurf-usage-analytics
 description: |
-  Analyze team AI usage patterns and productivity metrics. Activate when users mention
-  "usage analytics", "ai metrics", "productivity tracking", "usage reports",
-  or "roi analysis". Handles analytics and reporting configuration. Use when working with windsurf usage analytics functionality. Trigger with phrases like "windsurf usage analytics", "windsurf analytics", "windsurf".
-allowed-tools: Read,Grep,Glob
+  Analyze team AI usage patterns and productivity metrics. Activate when users mention "usage analytics", "ai metrics", "productivity tracking", "usage reports", or "roi analysis". Handles analytics and reporting configuration. Use when working with...
+allowed-tools: Read, Grep, Glob
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Usage Analytics
+
+This skill provides automated assistance for windsurf usage analytics tasks.
 
 ## Overview
 

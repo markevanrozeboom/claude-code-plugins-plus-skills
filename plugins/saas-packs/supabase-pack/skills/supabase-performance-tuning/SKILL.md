@@ -1,18 +1,15 @@
 ---
 name: supabase-performance-tuning
 description: |
-  Optimize Supabase API performance with caching, batching, and connection pooling.
-  Use when experiencing slow API responses, implementing caching strategies,
-  or optimizing request throughput for Supabase integrations.
-  Trigger with phrases like "supabase performance", "optimize supabase",
-  "supabase latency", "supabase caching", "supabase slow", "supabase batch".
+  Optimize Supabase API performance with caching, batching, and connection pooling. Use when experiencing slow API responses, implementing caching strategies, or optimizing request throughput for Supabase integrations. Trigger with phrases like "sup...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Performance Tuning
+
+This skill provides automated assistance for supabase performance tuning tasks.
 
 ## Prerequisites
 - Supabase SDK installed

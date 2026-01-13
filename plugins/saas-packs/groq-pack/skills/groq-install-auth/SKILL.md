@@ -1,18 +1,15 @@
 ---
 name: groq-install-auth
 description: |
-  Install and configure Groq SDK/CLI authentication.
-  Use when setting up a new Groq integration, configuring API keys,
-  or initializing Groq in your project.
-  Trigger with phrases like "install groq", "setup groq",
-  "groq auth", "configure groq API key".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
+  Install and configure groq sdk/cli authentication. use when setting up a new groq integration, configuring api keys, or initializing groq in your project. trigger with phrases like "install groq", "setup groq", "groq auth", "configure groq api key".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Groq Install & Auth
+
+This skill provides automated assistance for groq install auth tasks.
 
 ## Overview
 Set up Groq SDK/CLI and configure authentication credentials.

@@ -1,16 +1,15 @@
 ---
-name: "windsurf-terminal-ai"
+name: windsurf-terminal-ai
 description: |
-  Execute leverage AI-assisted terminal commands and debugging. Activate when users mention
-  "terminal help", "command suggestion", "debug terminal", "shell assistance",
-  or "cli help". Handles AI-enhanced terminal operations. Use when working with windsurf terminal ai functionality. Trigger with phrases like "windsurf terminal ai", "windsurf ai", "windsurf".
-allowed-tools: "Read,Bash(cmd:*),Grep"
+  Execute leverage ai-assisted terminal commands and debugging. activate when users mention "terminal help", "command suggestion", "debug terminal", "shell assistance", or "cli help". handles ai-enhanced terminal operations. use when working with wi...
+allowed-tools: Read, Bash(cmd:*), Grep
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Terminal Ai
+
+This skill provides automated assistance for windsurf terminal ai tasks.
 
 ## Overview
 

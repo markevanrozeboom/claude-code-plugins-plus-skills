@@ -1,16 +1,15 @@
 ---
 name: klingai-performance-tuning
 description: |
-  Optimize Kling AI performance for speed and quality. Use when improving generation times,
-  reducing costs, or enhancing output quality. Trigger with phrases like 'klingai performance',
-  'kling ai optimization', 'faster klingai', 'klingai quality settings'.
+  Optimize Kling AI performance for speed and quality. Use when improving generation times, reducing costs, or enhancing output quality. Trigger with phrases like 'klingai performance', 'kling ai optimization', 'faster klingai', 'klingai quality set...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Performance Tuning
+
+This skill provides automated assistance for klingai performance tuning tasks.
 
 ## Overview
 

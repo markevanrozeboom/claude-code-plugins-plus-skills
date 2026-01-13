@@ -1,18 +1,15 @@
 ---
 name: vercel-enterprise-rbac
 description: |
-  Configure Vercel enterprise SSO, role-based access control, and organization management.
-  Use when implementing SSO integration, configuring role-based permissions,
-  or setting up organization-level controls for Vercel.
-  Trigger with phrases like "vercel SSO", "vercel RBAC",
-  "vercel enterprise", "vercel roles", "vercel permissions", "vercel SAML".
+  Configure Vercel enterprise SSO, role-based access control, and organization management. Use when implementing SSO integration, configuring role-based permissions, or setting up organization-level controls for Vercel. Trigger with phrases like "ve...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Enterprise Rbac
+
+This skill provides automated assistance for vercel enterprise rbac tasks.
 
 ## Prerequisites
 - Vercel Enterprise tier subscription

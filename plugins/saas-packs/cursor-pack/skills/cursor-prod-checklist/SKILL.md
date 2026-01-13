@@ -1,15 +1,15 @@
 ---
-name: "cursor-prod-checklist"
+name: cursor-prod-checklist
 description: |
-  Execute production readiness checklist for Cursor IDE setup. Triggers on "cursor production",
-  "cursor ready", "cursor checklist", "optimize cursor setup". Use when working with cursor prod checklist functionality. Trigger with phrases like "cursor prod checklist", "cursor checklist", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Execute production readiness checklist for cursor ide setup. triggers on "cursor production", "cursor ready", "cursor checklist", "optimize cursor setup". use when working with cursor prod checklist functionality. trigger with phrases like "cursor...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Prod Checklist
+
+This skill provides automated assistance for cursor prod checklist tasks.
 
 ## Overview
 

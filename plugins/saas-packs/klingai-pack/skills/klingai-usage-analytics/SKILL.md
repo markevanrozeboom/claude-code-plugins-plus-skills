@@ -1,16 +1,15 @@
 ---
 name: klingai-usage-analytics
 description: |
-  Build usage analytics and reporting for Kling AI. Use when tracking generation patterns,
-  analyzing costs, or creating dashboards. Trigger with phrases like 'klingai analytics',
-  'kling ai usage report', 'klingai metrics', 'video generation stats'.
+  Build usage analytics and reporting for Kling AI. Use when tracking generation patterns, analyzing costs, or creating dashboards. Trigger with phrases like 'klingai analytics', 'kling ai usage report', 'klingai metrics', 'video generation stats'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Usage Analytics
+
+This skill provides automated assistance for klingai usage analytics tasks.
 
 ## Overview
 

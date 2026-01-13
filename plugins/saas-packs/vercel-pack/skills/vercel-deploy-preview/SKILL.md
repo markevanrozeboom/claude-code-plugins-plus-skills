@@ -1,18 +1,15 @@
 ---
 name: vercel-deploy-preview
 description: |
-  Execute Vercel primary workflow: Deploy Preview.
-  Use when Deploying a preview for a pull request,
-  Testing changes before production, or Sharing preview URLs with stakeholders.
-  Trigger with phrases like "vercel deploy preview",
-  "create preview deployment with vercel".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute vercel primary workflow: deploy preview. use when deploying a preview for a pull request, testing changes before production, or sharing preview urls with stakeholders. trigger with phrases like "vercel deploy preview", "create preview depl...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Deploy Preview
+
+This skill provides automated assistance for vercel deploy preview tasks.
 
 ## Overview
 Deploy preview environments for pull requests and branches.

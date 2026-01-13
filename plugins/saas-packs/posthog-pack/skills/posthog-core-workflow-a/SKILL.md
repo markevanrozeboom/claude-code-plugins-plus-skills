@@ -1,18 +1,15 @@
 ---
 name: posthog-core-workflow-a
 description: |
-  Execute PostHog primary workflow: Core Workflow A.
-  Use when implementing primary use case,
-  building main features, or core integration tasks.
-  Trigger with phrases like "posthog main workflow",
-  "primary task with posthog".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute posthog primary workflow: core workflow a. use when implementing primary use case, building main features, or core integration tasks. trigger with phrases like "posthog main workflow", "primary task with posthog".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # PostHog Core Workflow A
+
+This skill provides automated assistance for posthog core workflow a tasks.
 
 ## Overview
 Primary money-path workflow for PostHog. This is the most common use case.

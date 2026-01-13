@@ -1,18 +1,15 @@
 ---
 name: vercel-data-handling
 description: |
-  Implement Vercel PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Vercel integrations.
-  Trigger with phrases like "vercel data", "vercel PII",
-  "vercel GDPR", "vercel data retention", "vercel privacy", "vercel CCPA".
+  Implement vercel pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for vercel integration...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Data Handling
+
+This skill provides automated assistance for vercel data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Vercel.

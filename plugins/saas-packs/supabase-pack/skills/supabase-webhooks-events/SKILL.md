@@ -1,18 +1,15 @@
 ---
 name: supabase-webhooks-events
 description: |
-  Implement Supabase webhook signature validation and event handling.
-  Use when setting up webhook endpoints, implementing signature verification,
-  or handling Supabase event notifications securely.
-  Trigger with phrases like "supabase webhook", "supabase events",
-  "supabase webhook signature", "handle supabase events", "supabase notifications".
-allowed-tools: Read, Write, Edit, Bash(curl:*)
+  Implement supabase webhook signature validation and event handling. use when setting up webhook endpoints, implementing signature verification, or handling supabase event notifications securely. trigger with phrases like "supabase webhook", "supab...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Webhooks Events
+
+This skill provides automated assistance for supabase webhooks events tasks.
 
 ## Prerequisites
 - Supabase webhook secret configured

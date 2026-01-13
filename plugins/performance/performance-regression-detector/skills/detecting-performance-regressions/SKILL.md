@@ -1,10 +1,11 @@
 ---
 name: detecting-performance-regressions
-description: Automatically detect performance regressions in CI/CD pipelines by comparing metrics against baselines. Use when validating builds or analyzing performance trends. Trigger with phrases like "detect performance regression", "compare performance metrics", or "analyze performance degradation".
+description: |
+  Automatically detect performance regressions in ci/cd pipelines by comparing metrics against baselines. use when validating builds or analyzing performance trends. trigger with phrases like "detect performance regression", "compare performance met...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
-allowed-tools: "Read, Write, Edit, Grep, Glob, Bash(ci:*), Bash(metrics:*), Bash(testing:*)"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Performance Regression Detector
 

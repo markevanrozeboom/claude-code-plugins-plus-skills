@@ -1,16 +1,15 @@
 ---
-name: "windsurf-multi-file-editing"
+name: windsurf-multi-file-editing
 description: |
-  Manage multi-file edits with Cascade coordination. Activate when users mention
-  "multi-file edit", "edit multiple files", "cross-file changes", "refactor across files",
-  or "batch modifications". Handles coordinated multi-file operations. Use when working with windsurf multi file editing functionality. Trigger with phrases like "windsurf multi file editing", "windsurf editing", "windsurf".
-allowed-tools: Read,Write,Edit,Grep,Glob
+  Manage multi-file edits with Cascade coordination. Activate when users mention "multi-file edit", "edit multiple files", "cross-file changes", "refactor across files", or "batch modifications". Handles coordinated multi-file operations. Use when w...
+allowed-tools: Read, Write, Edit, Grep, Glob
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Multi File Editing
+
+This skill provides automated assistance for windsurf multi file editing tasks.
 
 ## Overview
 

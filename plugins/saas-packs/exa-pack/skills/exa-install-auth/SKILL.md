@@ -1,18 +1,15 @@
 ---
 name: exa-install-auth
 description: |
-  Install and configure Exa SDK/CLI authentication.
-  Use when setting up a new Exa integration, configuring API keys,
-  or initializing Exa in your project.
-  Trigger with phrases like "install exa", "setup exa",
-  "exa auth", "configure exa API key".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
+  Install and configure exa sdk/cli authentication. use when setting up a new exa integration, configuring api keys, or initializing exa in your project. trigger with phrases like "install exa", "setup exa", "exa auth", "configure exa api key".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Exa Install & Auth
+
+This skill provides automated assistance for exa install auth tasks.
 
 ## Overview
 Set up Exa SDK/CLI and configure authentication credentials.

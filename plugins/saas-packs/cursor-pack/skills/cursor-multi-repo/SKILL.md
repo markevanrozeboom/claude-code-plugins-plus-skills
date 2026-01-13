@@ -1,15 +1,15 @@
 ---
-name: "cursor-multi-repo"
+name: cursor-multi-repo
 description: |
-  Manage work with multiple repositories in Cursor. Triggers on "cursor multi repo",
-  "cursor multiple projects", "cursor monorepo", "cursor workspace". Use when working with cursor multi repo functionality. Trigger with phrases like "cursor multi repo", "cursor repo", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage work with multiple repositories in Cursor. Triggers on "cursor multi repo", "cursor multiple projects", "cursor monorepo", "cursor workspace". Use when working with cursor multi repo functionality. Trigger with phrases like "cursor multi re...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Multi Repo
+
+This skill provides automated assistance for cursor multi repo tasks.
 
 ## Overview
 

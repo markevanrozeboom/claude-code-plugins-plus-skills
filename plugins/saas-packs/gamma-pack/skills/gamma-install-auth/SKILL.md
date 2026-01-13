@@ -1,18 +1,15 @@
 ---
 name: gamma-install-auth
 description: |
-  Install and configure Gamma API authentication.
-  Use when setting up a new Gamma integration, configuring API keys,
-  or initializing Gamma in your project.
-  Trigger with phrases like "install gamma", "setup gamma",
-  "gamma auth", "configure gamma API key".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
+  Install and configure gamma api authentication. use when setting up a new gamma integration, configuring api keys, or initializing gamma in your project. trigger with phrases like "install gamma", "setup gamma", "gamma auth", "configure gamma api ...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Gamma Install & Auth
+
+This skill provides automated assistance for gamma install auth tasks.
 
 ## Overview
 Set up Gamma API and configure authentication credentials for AI-powered presentation generation.

@@ -1,16 +1,15 @@
 ---
 name: klingai-webhook-config
 description: |
-  Configure webhooks for Kling AI job completion notifications. Use when building event-driven video
-  pipelines or need real-time job status updates. Trigger with phrases like 'klingai webhook',
-  'kling ai callback', 'klingai notifications', 'video completion webhook'.
+  Configure webhooks for Kling AI job completion notifications. Use when building event-driven video pipelines or need real-time job status updates. Trigger with phrases like 'klingai webhook', 'kling ai callback', 'klingai notifications', 'video co...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Kling AI Webhook Configuration
+
+This skill provides automated assistance for klingai webhook config tasks.
 
 ## Overview
 

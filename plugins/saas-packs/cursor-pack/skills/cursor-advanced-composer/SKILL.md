@@ -1,15 +1,15 @@
 ---
-name: "cursor-advanced-composer"
+name: cursor-advanced-composer
 description: |
-  Manage advanced Cursor Composer techniques for complex edits. Triggers on "advanced composer",
-  "composer patterns", "multi-file generation", "composer refactoring". Use when working with cursor advanced composer functionality. Trigger with phrases like "cursor advanced composer", "cursor composer", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage advanced Cursor Composer techniques for complex edits. Triggers on "advanced composer", "composer patterns", "multi-file generation", "composer refactoring". Use when working with cursor advanced composer functionality. Trigger with phrases...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Advanced Composer
+
+This skill provides automated assistance for cursor advanced composer tasks.
 
 ## Overview
 

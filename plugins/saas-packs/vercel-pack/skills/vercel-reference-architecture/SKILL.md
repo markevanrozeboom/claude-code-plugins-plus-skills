@@ -1,18 +1,15 @@
 ---
 name: vercel-reference-architecture
 description: |
-  Implement Vercel reference architecture with best-practice project layout.
-  Use when designing new Vercel integrations, reviewing project structure,
-  or establishing architecture standards for Vercel applications.
-  Trigger with phrases like "vercel architecture", "vercel best practices",
-  "vercel project structure", "how to organize vercel", "vercel layout".
+  Implement vercel reference architecture with best-practice project layout. use when designing new vercel integrations, reviewing project structure, or establishing architecture standards for vercel applications. trigger with phrases like "vercel a...
 allowed-tools: Read, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Reference Architecture
+
+This skill provides automated assistance for vercel reference architecture tasks.
 
 ## Prerequisites
 - Understanding of layered architecture

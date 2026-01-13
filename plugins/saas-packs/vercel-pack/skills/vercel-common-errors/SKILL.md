@@ -1,18 +1,15 @@
 ---
 name: vercel-common-errors
 description: |
-  Execute diagnose and fix Vercel common errors and exceptions.
-  Use when encountering Vercel errors, debugging failed requests,
-  or troubleshooting integration issues.
-  Trigger with phrases like "vercel error", "fix vercel",
-  "vercel not working", "debug vercel".
-allowed-tools: Read, Grep, Bash(curl:*)
+  Execute diagnose and fix vercel common errors and exceptions. use when encountering vercel errors, debugging failed requests, or troubleshooting integration issues. trigger with phrases like "vercel error", "fix vercel", "vercel not working", "deb...
+allowed-tools: Read, Grep, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Common Errors
+
+This skill provides automated assistance for vercel common errors tasks.
 
 ## Prerequisites
 - Vercel SDK installed

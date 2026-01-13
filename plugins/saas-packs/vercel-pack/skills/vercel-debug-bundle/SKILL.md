@@ -1,18 +1,15 @@
 ---
 name: vercel-debug-bundle
 description: |
-  Execute collect Vercel debug evidence for support tickets and troubleshooting.
-  Use when encountering persistent issues, preparing support tickets,
-  or collecting diagnostic information for Vercel problems.
-  Trigger with phrases like "vercel debug", "vercel support bundle",
-  "collect vercel logs", "vercel diagnostic".
-allowed-tools: Read, Bash(grep:*), Bash(curl:*), Bash(tar:*), Grep
+  Execute collect vercel debug evidence for support tickets and troubleshooting. use when encountering persistent issues, preparing support tickets, or collecting diagnostic information for vercel problems. trigger with phrases like "vercel debug", ...
+allowed-tools: Read, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Debug Bundle
+
+This skill provides automated assistance for vercel debug bundle tasks.
 
 ## Prerequisites
 - Vercel SDK installed

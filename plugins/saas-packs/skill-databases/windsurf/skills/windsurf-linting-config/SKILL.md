@@ -1,16 +1,15 @@
 ---
-name: "windsurf-linting-config"
+name: windsurf-linting-config
 description: |
-  Configure and enforce code quality with AI-assisted linting. Activate when users mention
-  "configure linting", "eslint setup", "code quality rules", "linting configuration",
-  or "code standards". Handles linting tool configuration. Use when configuring systems or services. Trigger with phrases like "windsurf linting config", "windsurf config", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*)"
+  Configure and enforce code quality with AI-assisted linting. Activate when users mention "configure linting", "eslint setup", "code quality rules", "linting configuration", or "code standards". Handles linting tool configuration. Use when configur...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Linting Config
+
+This skill provides automated assistance for windsurf linting config tasks.
 
 ## Overview
 

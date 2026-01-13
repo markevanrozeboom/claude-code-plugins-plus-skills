@@ -1,16 +1,15 @@
 ---
-name: "windsurf-git-integration"
+name: windsurf-git-integration
 description: |
-  Configure Git integration with Cascade AI assistance. Activate when users mention
-  "git setup", "version control", "commit messages", "branch management",
-  or "source control". Handles Git configuration and AI-assisted workflows. Use when working with windsurf git integration functionality. Trigger with phrases like "windsurf git integration", "windsurf integration", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*)"
+  Configure Git integration with Cascade AI assistance. Activate when users mention "git setup", "version control", "commit messages", "branch management", or "source control". Handles Git configuration and AI-assisted workflows. Use when working wi...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Git Integration
+
+This skill provides automated assistance for windsurf git integration tasks.
 
 ## Overview
 

@@ -1,17 +1,15 @@
 ---
 name: tracking-crypto-prices
 description: |
-  Track real-time cryptocurrency prices across exchanges with historical data and alerts.
-  Use when monitoring real-time cryptocurrency prices.
-  Trigger with phrases like "check price", "track prices", or "get price alert".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:price-*)
+  Track real-time cryptocurrency prices across exchanges with historical data and alerts. use when monitoring real-time cryptocurrency prices. trigger with phrases like "check price", "track prices", or "get price alert".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Tracking Crypto Prices
+
+This skill provides automated assistance for tracking crypto prices tasks.
 
 ## Overview
 

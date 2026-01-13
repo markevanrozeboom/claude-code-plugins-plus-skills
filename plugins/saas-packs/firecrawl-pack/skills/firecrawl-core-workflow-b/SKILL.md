@@ -1,18 +1,15 @@
 ---
 name: firecrawl-core-workflow-b
 description: |
-  Execute FireCrawl secondary workflow: Core Workflow B.
-  Use when implementing secondary use case,
-  or complementing primary workflow.
-  Trigger with phrases like "firecrawl secondary workflow",
-  "secondary task with firecrawl".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute firecrawl secondary workflow: core workflow b. use when implementing secondary use case, or complementing primary workflow. trigger with phrases like "firecrawl secondary workflow", "secondary task with firecrawl".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # FireCrawl Core Workflow B
+
+This skill provides automated assistance for firecrawl core workflow b tasks.
 
 ## Overview
 Secondary workflow for FireCrawl. Complements the primary workflow.

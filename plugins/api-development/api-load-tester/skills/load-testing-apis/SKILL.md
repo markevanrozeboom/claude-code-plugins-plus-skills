@@ -1,17 +1,15 @@
 ---
 name: load-testing-apis
 description: |
-  Execute comprehensive load and stress testing to validate API performance and scalability.
-  Use when validating API performance under load.
-  Trigger with phrases like "load test the API", "stress test API", or "benchmark API performance".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:load-*)
+  Execute comprehensive load and stress testing to validate api performance and scalability. use when validating api performance under load. trigger with phrases like "load test the api", "stress test api", or "benchmark api performance".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Load Testing Apis
+
+This skill provides automated assistance for load testing apis tasks.
 
 ## Overview
 

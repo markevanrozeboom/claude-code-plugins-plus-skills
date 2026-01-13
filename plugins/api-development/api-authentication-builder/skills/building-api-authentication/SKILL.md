@@ -1,17 +1,15 @@
 ---
 name: building-api-authentication
 description: |
-  Build secure API authentication systems with OAuth2, JWT, API keys, and session management.
-  Use when implementing secure authentication flows.
-  Trigger with phrases like "build authentication", "add API auth", or "secure the API".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:auth-*)
+  Build secure API authentication systems with OAuth2, JWT, API keys, and session management. Use when implementing secure authentication flows. Trigger with phrases like "build authentication", "add API auth", or "secure the API".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Building Api Authentication
+
+This skill provides automated assistance for building api authentication tasks.
 
 ## Overview
 

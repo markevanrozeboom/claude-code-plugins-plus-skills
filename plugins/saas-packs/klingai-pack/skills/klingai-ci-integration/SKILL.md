@@ -1,16 +1,15 @@
 ---
 name: klingai-ci-integration
 description: |
-  Execute integrate Kling AI video generation into CI/CD pipelines. Use when automating video
-  content generation in build pipelines. Trigger with phrases like 'klingai ci',
-  'kling ai github actions', 'klingai automation', 'automated video generation'.
+  Execute integrate kling ai video generation into ci/cd pipelines. use when automating video content generation in build pipelines. trigger with phrases like 'klingai ci', 'kling ai github actions', 'klingai automation', 'automated video generation'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Ci Integration
+
+This skill provides automated assistance for klingai ci integration tasks.
 
 ## Overview
 

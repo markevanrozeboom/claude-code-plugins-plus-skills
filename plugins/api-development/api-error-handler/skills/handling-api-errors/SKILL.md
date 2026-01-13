@@ -1,17 +1,15 @@
 ---
 name: handling-api-errors
 description: |
-  Implement standardized error handling with proper HTTP status codes and error responses.
-  Use when implementing standardized error handling.
-  Trigger with phrases like "add error handling", "standardize errors", or "implement error responses".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:error-*)
+  Implement standardized error handling with proper http status codes and error responses. use when implementing standardized error handling. trigger with phrases like "add error handling", "standardize errors", or "implement error responses".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Handling Api Errors
+
+This skill provides automated assistance for handling api errors tasks.
 
 ## Overview
 

@@ -1,10 +1,11 @@
 ---
 name: scanning-for-secrets
-description: Detect exposed secrets, API keys, and credentials in code. Use when auditing for secret leaks. Trigger with 'scan for secrets', 'find exposed keys', or 'check credentials'.
+description: |
+  Detect exposed secrets, api keys, and credentials in code. use when auditing for secret leaks. trigger with 'scan for secrets', 'find exposed keys', or 'check credentials'.
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
-allowed-tools: "Read, Write, Edit, Grep, Glob, Bash(security:*), Bash(scan:*), Bash(audit:*)"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Secret Scanner
 

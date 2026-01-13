@@ -1,18 +1,15 @@
 ---
 name: perplexity-core-workflow-b
 description: |
-  Execute Perplexity secondary workflow: Core Workflow B.
-  Use when implementing secondary use case,
-  or complementing primary workflow.
-  Trigger with phrases like "perplexity secondary workflow",
-  "secondary task with perplexity".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute perplexity secondary workflow: core workflow b. use when implementing secondary use case, or complementing primary workflow. trigger with phrases like "perplexity secondary workflow", "secondary task with perplexity".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Perplexity Core Workflow B
+
+This skill provides automated assistance for perplexity core workflow b tasks.
 
 ## Overview
 Secondary workflow for Perplexity. Complements the primary workflow.

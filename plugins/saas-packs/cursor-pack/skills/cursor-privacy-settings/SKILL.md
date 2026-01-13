@@ -1,15 +1,15 @@
 ---
-name: "cursor-privacy-settings"
+name: cursor-privacy-settings
 description: |
-  Configure Cursor privacy and data handling settings. Triggers on "cursor privacy",
-  "cursor data", "cursor security", "privacy mode", "cursor telemetry". Use when working with cursor privacy settings functionality. Trigger with phrases like "cursor privacy settings", "cursor settings", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Configure Cursor privacy and data handling settings. Triggers on "cursor privacy", "cursor data", "cursor security", "privacy mode", "cursor telemetry". Use when working with cursor privacy settings functionality. Trigger with phrases like "cursor...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Privacy Settings
+
+This skill provides automated assistance for cursor privacy settings tasks.
 
 ## Overview
 

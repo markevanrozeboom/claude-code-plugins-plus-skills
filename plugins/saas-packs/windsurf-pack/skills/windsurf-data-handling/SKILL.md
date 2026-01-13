@@ -1,18 +1,15 @@
 ---
 name: windsurf-data-handling
 description: |
-  Implement Windsurf PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Windsurf integrations.
-  Trigger with phrases like "windsurf data", "windsurf PII",
-  "windsurf GDPR", "windsurf data retention", "windsurf privacy", "windsurf CCPA".
+  Implement windsurf pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for windsurf integra...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Windsurf Data Handling
+
+This skill provides automated assistance for windsurf data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Windsurf.

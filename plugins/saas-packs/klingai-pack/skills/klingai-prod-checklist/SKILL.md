@@ -1,16 +1,15 @@
 ---
 name: klingai-prod-checklist
 description: |
-  Execute pre-launch production readiness checklist for Kling AI. Use when preparing to deploy video
-  generation to production. Trigger with phrases like 'klingai production', 'kling ai go-live',
-  'klingai launch checklist', 'deploy klingai'.
+  Execute pre-launch production readiness checklist for kling ai. use when preparing to deploy video generation to production. trigger with phrases like 'klingai production', 'kling ai go-live', 'klingai launch checklist', 'deploy klingai'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Prod Checklist
+
+This skill provides automated assistance for klingai prod checklist tasks.
 
 ## Overview
 

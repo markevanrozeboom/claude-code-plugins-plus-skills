@@ -1,18 +1,15 @@
 ---
 name: vercel-upgrade-migration
 description: |
-  Execute analyze, plan, and execute Vercel SDK upgrades with breaking change detection.
-  Use when upgrading Vercel SDK versions, detecting deprecations,
-  or migrating to new API versions.
-  Trigger with phrases like "upgrade vercel", "vercel migration",
-  "vercel breaking changes", "update vercel SDK", "analyze vercel version".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(git:*)
+  Execute analyze, plan, and execute vercel sdk upgrades with breaking change detection. use when upgrading vercel sdk versions, detecting deprecations, or migrating to new api versions. trigger with phrases like "upgrade vercel", "vercel migration"...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Upgrade Migration
+
+This skill provides automated assistance for vercel upgrade migration tasks.
 
 ## Prerequisites
 - Current Vercel SDK installed

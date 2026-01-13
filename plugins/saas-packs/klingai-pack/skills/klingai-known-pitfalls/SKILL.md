@@ -1,16 +1,15 @@
 ---
 name: klingai-known-pitfalls
 description: |
-  Manage avoid common mistakes when using Kling AI. Use when troubleshooting issues or learning
-  best practices to prevent problems. Trigger with phrases like 'klingai pitfalls',
-  'kling ai mistakes', 'klingai gotchas', 'klingai best practices'.
+  Manage avoid common mistakes when using Kling AI. Use when troubleshooting issues or learning best practices to prevent problems. Trigger with phrases like 'klingai pitfalls', 'kling ai mistakes', 'klingai gotchas', 'klingai best practices'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Known Pitfalls
+
+This skill provides automated assistance for klingai known pitfalls tasks.
 
 ## Overview
 

@@ -1,18 +1,15 @@
 ---
 name: replit-hello-world
 description: |
-  Create a minimal working Replit example.
-  Use when starting a new Replit integration, testing your setup,
-  or learning basic Replit API patterns.
-  Trigger with phrases like "replit hello world", "replit example",
-  "replit quick start", "simple replit code".
+  Create a minimal working Replit example. Use when starting a new Replit integration, testing your setup, or learning basic Replit API patterns. Trigger with phrases like "replit hello world", "replit example", "replit quick start", "simple replit ...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Replit Hello World
+
+This skill provides automated assistance for replit hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core Replit functionality.

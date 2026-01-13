@@ -1,15 +1,15 @@
 ---
-name: "cursor-compliance-audit"
+name: cursor-compliance-audit
 description: |
-  Execute compliance and security auditing for Cursor usage. Triggers on "cursor compliance",
-  "cursor audit", "cursor security review", "cursor soc2", "cursor gdpr". Use when analyzing or auditing cursor compliance audit. Trigger with phrases like "cursor compliance audit", "cursor audit", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Execute compliance and security auditing for cursor usage. triggers on "cursor compliance", "cursor audit", "cursor security review", "cursor soc2", "cursor gdpr". use when analyzing or auditing cursor compliance audit. trigger with phrases like "...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Compliance Audit
+
+This skill provides automated assistance for cursor compliance audit tasks.
 
 ## Overview
 

@@ -1,11 +1,8 @@
 ---
 name: running-chaos-tests
 description: |
-  Execute chaos engineering experiments to test system resilience.
-  Use when performing specialized testing.
-  Trigger with phrases like "run chaos tests", "test resilience", or "inject failures".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:chaos-*)
+  Execute chaos engineering experiments to test system resilience. use when performing specialized testing. trigger with phrases like "run chaos tests", "test resilience", or "inject failures".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

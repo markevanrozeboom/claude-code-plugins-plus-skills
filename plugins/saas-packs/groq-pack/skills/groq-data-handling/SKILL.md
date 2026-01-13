@@ -1,18 +1,15 @@
 ---
 name: groq-data-handling
 description: |
-  Implement Groq PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Groq integrations.
-  Trigger with phrases like "groq data", "groq PII",
-  "groq GDPR", "groq data retention", "groq privacy", "groq CCPA".
+  Implement groq pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for groq integrations. t...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Groq Data Handling
+
+This skill provides automated assistance for groq data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Groq.

@@ -1,18 +1,15 @@
 ---
 name: langchain-incident-runbook
 description: |
-  Incident response procedures for LangChain production issues.
-  Use when responding to production incidents, diagnosing outages,
-  or implementing emergency procedures for LLM applications.
-  Trigger with phrases like "langchain incident", "langchain outage",
-  "langchain production issue", "langchain emergency", "langchain down".
-allowed-tools: Read, Write, Edit, Bash(curl:*), Grep
+  Incident response procedures for langchain production issues. use when responding to production incidents, diagnosing outages, or implementing emergency procedures for llm applications. trigger with phrases like "langchain incident", "langchain ou...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # LangChain Incident Runbook
+
+This skill provides automated assistance for langchain incident runbook tasks.
 
 ## Overview
 Standard operating procedures for responding to LangChain production incidents with diagnosis, mitigation, and recovery steps.

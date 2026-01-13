@@ -1,11 +1,8 @@
 ---
 name: generating-unit-tests
 description: |
-  Test automatically generate comprehensive unit tests from source code covering happy paths, edge cases, and error conditions.
-  Use when creating test coverage for functions, classes, or modules.
-  Trigger with phrases like "generate unit tests", "create tests for", or "add test coverage".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:unit-*)
+  Test automatically generate comprehensive unit tests from source code covering happy paths, edge cases, and error conditions. Use when creating test coverage for functions, classes, or modules. Trigger with phrases like "generate unit tests", "cre...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

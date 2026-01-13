@@ -1,16 +1,15 @@
 ---
-name: "windsurf-workspace-setup"
+name: windsurf-workspace-setup
 description: |
-  Initialize Windsurf workspace with project-specific AI rules. Activate when users mention
-  "create windsurfrules", "setup workspace", "configure project ai", "initialize windsurf workspace",
-  or "migrate to windsurf". Handles workspace configuration and team standardization. Use when working with windsurf workspace setup functionality. Trigger with phrases like "windsurf workspace setup", "windsurf setup", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*)"
+  Initialize windsurf workspace with project-specific ai rules. activate when users mention "create windsurfrules", "setup workspace", "configure project ai", "initialize windsurf workspace", or "migrate to windsurf". handles workspace configuration...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Workspace Setup
+
+This skill provides automated assistance for windsurf workspace setup tasks.
 
 ## Overview
 

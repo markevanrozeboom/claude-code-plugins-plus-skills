@@ -1,10 +1,11 @@
 ---
 name: scanning-for-gdpr-compliance
-description: Scan for GDPR compliance issues in data handling and privacy practices. Use when ensuring EU data protection compliance. Trigger with 'scan GDPR compliance', 'check data privacy', or 'validate GDPR'.
+description: |
+  Scan for gdpr compliance issues in data handling and privacy practices. use when ensuring eu data protection compliance. trigger with 'scan gdpr compliance', 'check data privacy', or 'validate gdpr'.
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
-allowed-tools: "Read, Write, Edit, Grep, Glob, Bash(security:*), Bash(scan:*), Bash(audit:*)"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Gdpr Compliance Scanner
 

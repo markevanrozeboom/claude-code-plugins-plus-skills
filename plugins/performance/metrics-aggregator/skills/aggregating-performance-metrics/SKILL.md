@@ -1,10 +1,11 @@
 ---
 name: aggregating-performance-metrics
-description: Aggregate and centralize performance metrics from applications, systems, databases, caches, and services. Use when consolidating monitoring data from multiple sources. Trigger with phrases like "aggregate metrics", "centralize monitoring", or "collect performance data".
+description: |
+  Aggregate and centralize performance metrics from applications, systems, databases, caches, and services. use when consolidating monitoring data from multiple sources. trigger with phrases like "aggregate metrics", "centralize monitoring", or "col...
+allowed-tools: Read, Write, Bash(cmd:*), Grep
 version: 1.0.0
-allowed-tools: "Read, Write, Bash(prometheus:*), Bash(metrics:*), Bash(monitoring:*), Grep"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Metrics Aggregator
 

@@ -7,8 +7,9 @@ version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Gcp Examples Expert
+
+This skill provides automated assistance for gcp examples expert tasks.
 
 ## Overview
 

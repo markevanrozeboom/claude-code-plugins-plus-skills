@@ -1,17 +1,15 @@
 ---
 name: tracking-crypto-derivatives
 description: |
-  Track futures, options, and perpetual swap positions with P&L calculations.
-  Use when tracking futures and options positions.
-  Trigger with phrases like "track derivatives", "check futures positions", or "analyze perps".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:derivatives-*)
+  Track futures, options, and perpetual swap positions with p&l calculations. use when tracking futures and options positions. trigger with phrases like "track derivatives", "check futures positions", or "analyze perps".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Tracking Crypto Derivatives
+
+This skill provides automated assistance for tracking crypto derivatives tasks.
 
 ## Overview
 

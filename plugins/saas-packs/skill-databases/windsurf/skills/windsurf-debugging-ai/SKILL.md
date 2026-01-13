@@ -1,16 +1,15 @@
 ---
-name: "windsurf-debugging-ai"
+name: windsurf-debugging-ai
 description: |
-  Execute use Cascade for intelligent debugging and error analysis. Activate when users mention
-  "debug with ai", "error analysis", "cascade debug", "find bug",
-  or "troubleshoot code". Handles AI-assisted debugging workflows. Use when debugging issues or troubleshooting. Trigger with phrases like "windsurf debugging ai", "windsurf ai", "windsurf".
-allowed-tools: "Read,Grep,Glob,Bash(cmd:*)"
+  Execute use cascade for intelligent debugging and error analysis. activate when users mention "debug with ai", "error analysis", "cascade debug", "find bug", or "troubleshoot code". handles ai-assisted debugging workflows. use when debugging issue...
+allowed-tools: Read, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Debugging Ai
+
+This skill provides automated assistance for windsurf debugging ai tasks.
 
 ## Overview
 

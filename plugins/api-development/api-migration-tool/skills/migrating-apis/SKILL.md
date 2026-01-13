@@ -1,17 +1,15 @@
 ---
 name: migrating-apis
 description: |
-  Implement API migrations between versions, platforms, or frameworks with minimal downtime.
-  Use when upgrading APIs between versions.
-  Trigger with phrases like "migrate the API", "upgrade API version", or "migrate to new API".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:migrate-*)
+  Implement api migrations between versions, platforms, or frameworks with minimal downtime. use when upgrading apis between versions. trigger with phrases like "migrate the api", "upgrade api version", or "migrate to new api".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Migrating Apis
+
+This skill provides automated assistance for migrating apis tasks.
 
 ## Overview
 

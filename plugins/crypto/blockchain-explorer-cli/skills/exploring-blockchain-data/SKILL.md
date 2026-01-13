@@ -1,17 +1,15 @@
 ---
 name: exploring-blockchain-data
 description: |
-  Process query and analyze blockchain data including blocks, transactions, and smart contracts.
-  Use when querying blockchain data and transactions.
-  Trigger with phrases like "explore blockchain", "query transactions", or "check on-chain data".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:explorer-*)
+  Process query and analyze blockchain data including blocks, transactions, and smart contracts. Use when querying blockchain data and transactions. Trigger with phrases like "explore blockchain", "query transactions", or "check on-chain data".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Exploring Blockchain Data
+
+This skill provides automated assistance for exploring blockchain data tasks.
 
 ## Overview
 

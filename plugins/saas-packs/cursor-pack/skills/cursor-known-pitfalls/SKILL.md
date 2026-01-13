@@ -1,15 +1,15 @@
 ---
-name: "cursor-known-pitfalls"
+name: cursor-known-pitfalls
 description: |
-  Manage avoid common Cursor IDE pitfalls and mistakes. Triggers on "cursor pitfalls",
-  "cursor mistakes", "cursor gotchas", "cursor issues", "cursor problems". Use when working with cursor known pitfalls functionality. Trigger with phrases like "cursor known pitfalls", "cursor pitfalls", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage avoid common Cursor IDE pitfalls and mistakes. Triggers on "cursor pitfalls", "cursor mistakes", "cursor gotchas", "cursor issues", "cursor problems". Use when working with cursor known pitfalls functionality. Trigger with phrases like "cur...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Known Pitfalls
+
+This skill provides automated assistance for cursor known pitfalls tasks.
 
 ## Overview
 

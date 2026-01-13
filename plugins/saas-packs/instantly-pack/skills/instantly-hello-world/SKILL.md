@@ -1,18 +1,15 @@
 ---
 name: instantly-hello-world
 description: |
-  Create a minimal working Instantly example.
-  Use when starting a new Instantly integration, testing your setup,
-  or learning basic Instantly API patterns.
-  Trigger with phrases like "instantly hello world", "instantly example",
-  "instantly quick start", "simple instantly code".
+  Create a minimal working Instantly example. Use when starting a new Instantly integration, testing your setup, or learning basic Instantly API patterns. Trigger with phrases like "instantly hello world", "instantly example", "instantly quick start...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Instantly Hello World
+
+This skill provides automated assistance for instantly hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core Instantly functionality.

@@ -1,18 +1,15 @@
 ---
 name: retellai-hello-world
 description: |
-  Create a minimal working Retell AI example.
-  Use when starting a new Retell AI integration, testing your setup,
-  or learning basic Retell AI API patterns.
-  Trigger with phrases like "retellai hello world", "retellai example",
-  "retellai quick start", "simple retellai code".
+  Create a minimal working Retell AI example. Use when starting a new Retell AI integration, testing your setup, or learning basic Retell AI API patterns. Trigger with phrases like "retellai hello world", "retellai example", "retellai quick start", ...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Retell AI Hello World
+
+This skill provides automated assistance for retellai hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core Retell AI functionality.

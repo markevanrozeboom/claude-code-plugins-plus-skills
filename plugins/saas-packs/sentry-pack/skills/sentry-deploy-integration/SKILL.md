@@ -1,18 +1,15 @@
 ---
 name: sentry-deploy-integration
 description: |
-  Track deployments and releases in Sentry.
-  Use when configuring deployment tracking, release health,
-  or connecting deployments to error data.
-  Trigger with phrases like "sentry deploy tracking", "sentry release health",
-  "track deployments sentry", "sentry deployment notification".
-allowed-tools: Read, Write, Edit, Bash(sentry-cli:*), Grep
+  Track deployments and releases in sentry. use when configuring deployment tracking, release health, or connecting deployments to error data. trigger with phrases like "sentry deploy tracking", "sentry release health", "track deployments sentry", "...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Deploy Integration
+
+This skill provides automated assistance for sentry deploy integration tasks.
 
 ## Prerequisites
 

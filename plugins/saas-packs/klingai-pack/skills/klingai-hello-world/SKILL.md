@@ -1,16 +1,15 @@
 ---
 name: klingai-hello-world
 description: |
-  Create your first Kling AI video generation with a simple example. Use when learning Kling AI
-  or testing your setup. Trigger with phrases like 'kling ai hello world', 'first kling ai video',
-  'klingai quickstart', 'test klingai'.
+  Create your first Kling AI video generation with a simple example. Use when learning Kling AI or testing your setup. Trigger with phrases like 'kling ai hello world', 'first kling ai video', 'klingai quickstart', 'test klingai'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Hello World
+
+This skill provides automated assistance for klingai hello world tasks.
 
 ## Overview
 

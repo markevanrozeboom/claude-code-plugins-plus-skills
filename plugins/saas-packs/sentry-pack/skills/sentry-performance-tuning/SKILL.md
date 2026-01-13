@@ -1,18 +1,15 @@
 ---
 name: sentry-performance-tuning
 description: |
-  Optimize Sentry performance monitoring configuration.
-  Use when tuning sample rates, reducing overhead,
-  or improving performance data quality.
-  Trigger with phrases like "sentry performance optimize", "tune sentry tracing",
-  "sentry overhead", "improve sentry performance".
+  Optimize Sentry performance monitoring configuration. Use when tuning sample rates, reducing overhead, or improving performance data quality. Trigger with phrases like "sentry performance optimize", "tune sentry tracing", "sentry overhead", "impro...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Performance Tuning
+
+This skill provides automated assistance for sentry performance tuning tasks.
 
 ## Prerequisites
 

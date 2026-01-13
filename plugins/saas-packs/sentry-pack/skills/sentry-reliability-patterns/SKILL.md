@@ -1,18 +1,15 @@
 ---
 name: sentry-reliability-patterns
 description: |
-  Build reliable Sentry integrations.
-  Use when handling SDK failures gracefully,
-  implementing retry logic, or ensuring error tracking uptime.
-  Trigger with phrases like "sentry reliability", "sentry failover",
-  "sentry sdk failure handling", "resilient sentry setup".
+  Build reliable Sentry integrations. Use when handling SDK failures gracefully, implementing retry logic, or ensuring error tracking uptime. Trigger with phrases like "sentry reliability", "sentry failover", "sentry sdk failure handling", "resilien...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Reliability Patterns
+
+This skill provides automated assistance for sentry reliability patterns tasks.
 
 ## Prerequisites
 

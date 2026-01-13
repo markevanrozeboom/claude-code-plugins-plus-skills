@@ -1,15 +1,15 @@
 ---
-name: "cursor-custom-prompts"
+name: cursor-custom-prompts
 description: |
-  Create effective custom prompts for Cursor AI. Triggers on "cursor prompts",
-  "prompt engineering cursor", "better cursor prompts", "cursor instructions". Use when working with cursor custom prompts functionality. Trigger with phrases like "cursor custom prompts", "cursor prompts", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Create effective custom prompts for Cursor AI. Triggers on "cursor prompts", "prompt engineering cursor", "better cursor prompts", "cursor instructions". Use when working with cursor custom prompts functionality. Trigger with phrases like "cursor ...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Custom Prompts
+
+This skill provides automated assistance for cursor custom prompts tasks.
 
 ## Overview
 

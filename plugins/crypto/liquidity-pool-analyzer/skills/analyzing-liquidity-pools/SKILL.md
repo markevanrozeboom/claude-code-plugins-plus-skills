@@ -1,17 +1,15 @@
 ---
 name: analyzing-liquidity-pools
 description: |
-  Analyze liquidity pool metrics including TVL, volume, fees, and impermanent loss.
-  Use when analyzing DEX liquidity pools.
-  Trigger with phrases like "analyze pool", "check TVL", or "calculate impermanent loss".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:liquidity-*)
+  Analyze liquidity pool metrics including TVL, volume, fees, and impermanent loss. Use when analyzing DEX liquidity pools. Trigger with phrases like "analyze pool", "check TVL", or "calculate impermanent loss".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Analyzing Liquidity Pools
+
+This skill provides automated assistance for analyzing liquidity pools tasks.
 
 ## Overview
 

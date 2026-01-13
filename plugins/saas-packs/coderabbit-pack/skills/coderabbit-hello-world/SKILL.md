@@ -1,18 +1,15 @@
 ---
 name: coderabbit-hello-world
 description: |
-  Create a minimal working CodeRabbit example.
-  Use when starting a new CodeRabbit integration, testing your setup,
-  or learning basic CodeRabbit API patterns.
-  Trigger with phrases like "coderabbit hello world", "coderabbit example",
-  "coderabbit quick start", "simple coderabbit code".
+  Create a minimal working CodeRabbit example. Use when starting a new CodeRabbit integration, testing your setup, or learning basic CodeRabbit API patterns. Trigger with phrases like "coderabbit hello world", "coderabbit example", "coderabbit quick...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # CodeRabbit Hello World
+
+This skill provides automated assistance for coderabbit hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core CodeRabbit functionality.

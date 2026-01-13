@@ -1,15 +1,15 @@
 ---
-name: "cursor-indexing-issues"
+name: cursor-indexing-issues
 description: |
-  Manage troubleshoot Cursor codebase indexing problems. Triggers on "cursor indexing",
-  "cursor index", "cursor codebase", "@codebase not working", "cursor search broken". Use when working with cursor indexing issues functionality. Trigger with phrases like "cursor indexing issues", "cursor issues", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage troubleshoot Cursor codebase indexing problems. Triggers on "cursor indexing", "cursor index", "cursor codebase", "@codebase not working", "cursor search broken". Use when working with cursor indexing issues functionality. Trigger with phra...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Indexing Issues
+
+This skill provides automated assistance for cursor indexing issues tasks.
 
 ## Overview
 

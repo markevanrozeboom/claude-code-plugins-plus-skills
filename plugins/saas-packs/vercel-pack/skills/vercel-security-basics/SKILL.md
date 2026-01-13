@@ -1,18 +1,15 @@
 ---
 name: vercel-security-basics
 description: |
-  Execute apply Vercel security best practices for secrets and access control.
-  Use when securing API keys, implementing least privilege access,
-  or auditing Vercel security configuration.
-  Trigger with phrases like "vercel security", "vercel secrets",
-  "secure vercel", "vercel API key security".
+  Execute apply vercel security best practices for secrets and access control. use when securing api keys, implementing least privilege access, or auditing vercel security configuration. trigger with phrases like "vercel security", "vercel secrets",...
 allowed-tools: Read, Write, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Security Basics
+
+This skill provides automated assistance for vercel security basics tasks.
 
 ## Prerequisites
 - Vercel SDK installed

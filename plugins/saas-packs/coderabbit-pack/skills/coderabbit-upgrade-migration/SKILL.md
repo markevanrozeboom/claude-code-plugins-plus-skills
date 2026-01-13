@@ -1,21 +1,15 @@
 ---
 name: coderabbit-upgrade-migration
 description: |
-  Analyze, plan, and execute CodeRabbit SDK upgrades with breaking change detection.
-  Use when upgrading CodeRabbit SDK versions, detecting deprecations,
-  or migrating to new API versions.
-  Trigger with phrases like "upgrade coderabbit", "coderabbit migration",
-  "coderabbit breaking changes", "update coderabbit SDK", "analyze coderabbit version".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(git:*)
+  Analyze, plan, and execute CodeRabbit SDK upgrades with breaking change detection. Use when upgrading CodeRabbit SDK versions, detecting deprecations, or migrating to new API versions. Trigger with phrases like "upgrade coderabbit", "coderabbit mi...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
+# Coderabbit Upgrade Migration
 
-# CodeRabbit Upgrade & Migration
-
-## Overview
-Guide for upgrading CodeRabbit SDK versions and handling breaking changes.
+This skill provides automated assistance for coderabbit upgrade migration tasks.
 
 ## Prerequisites
 - Current CodeRabbit SDK installed
@@ -23,28 +17,8 @@ Guide for upgrading CodeRabbit SDK versions and handling breaking changes.
 - Test suite available
 - Staging environment
 
-## Instructions
 
-### Step 1: Check Current Version
-```bash
-npm list @coderabbit/sdk
-npm view @coderabbit/sdk version
-```
-
-### Step 2: Review Changelog
-```bash
-open https://github.com/coderabbit/sdk/releases
-```
-
-### Step 3: Create Upgrade Branch
-```bash
-git checkout -b upgrade/coderabbit-sdk-vX.Y.Z
-npm install @coderabbit/sdk@latest
-npm test
-```
-
-### Step 4: Handle Breaking Changes
-Update import statements, configuration, and method signatures as needed.
+See `{baseDir}/references/implementation.md` for detailed implementation guide.
 
 ## Output
 - Updated SDK version
@@ -53,60 +27,13 @@ Update import statements, configuration, and method signatures as needed.
 - Documented rollback procedure
 
 ## Error Handling
-| SDK Version | API Version | Node.js | Breaking Changes |
-|-------------|-------------|---------|------------------|
-| 3.x | 2024-01 | 18+ | Major refactor |
-| 2.x | 2023-06 | 16+ | Auth changes |
-| 1.x | 2022-01 | 14+ | Initial release |
+
+See `{baseDir}/references/errors.md` for comprehensive error handling.
 
 ## Examples
 
-### Import Changes
-```typescript
-// Before (v1.x)
-import { Client } from '@coderabbit/sdk';
-
-// After (v2.x)
-import { CodeRabbitClient } from '@coderabbit/sdk';
-```
-
-### Configuration Changes
-```typescript
-// Before (v1.x)
-const client = new Client({ key: 'xxx' });
-
-// After (v2.x)
-const client = new CodeRabbitClient({
-  apiKey: 'xxx',
-});
-```
-
-### Rollback Procedure
-```bash
-npm install @coderabbit/sdk@1.x.x --save-exact
-```
-
-### Deprecation Handling
-```typescript
-// Monitor for deprecation warnings in development
-if (process.env.NODE_ENV === 'development') {
-  process.on('warning', (warning) => {
-    if (warning.name === 'DeprecationWarning') {
-      console.warn('[CodeRabbit]', warning.message);
-      // Log to tracking system for proactive updates
-    }
-  });
-}
-
-// Common deprecation patterns to watch for:
-// - Renamed methods: client.oldMethod() -> client.newMethod()
-// - Changed parameters: { key: 'x' } -> { apiKey: 'x' }
-// - Removed features: Check release notes before upgrading
-```
+See `{baseDir}/references/examples.md` for detailed examples.
 
 ## Resources
 - [CodeRabbit Changelog](https://github.com/coderabbit/sdk/releases)
 - [CodeRabbit Migration Guide](https://docs.coderabbit.com/migration)
-
-## Next Steps
-For CI integration during upgrades, see `coderabbit-ci-integration`.

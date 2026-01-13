@@ -7,8 +7,9 @@ version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Adk Deployment Specialist
+
+This skill provides automated assistance for adk deployment specialist tasks.
 
 ## Overview
 

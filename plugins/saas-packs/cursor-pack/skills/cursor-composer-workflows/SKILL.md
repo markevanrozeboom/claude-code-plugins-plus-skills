@@ -1,15 +1,15 @@
 ---
-name: "cursor-composer-workflows"
+name: cursor-composer-workflows
 description: |
-  Execute master Cursor Composer for multi-file AI edits. Triggers on "cursor composer",
-  "multi-file edit", "cursor generate files", "composer workflow", "cursor scaffold". Use when working with cursor composer workflows functionality. Trigger with phrases like "cursor composer workflows", "cursor workflows", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Execute master cursor composer for multi-file ai edits. triggers on "cursor composer", "multi-file edit", "cursor generate files", "composer workflow", "cursor scaffold". use when working with cursor composer workflows functionality. trigger with ...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Composer Workflows
+
+This skill provides automated assistance for cursor composer workflows tasks.
 
 ## Overview
 

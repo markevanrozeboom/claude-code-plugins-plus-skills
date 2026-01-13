@@ -1,18 +1,15 @@
 ---
 name: exa-hello-world
 description: |
-  Create a minimal working Exa example.
-  Use when starting a new Exa integration, testing your setup,
-  or learning basic Exa API patterns.
-  Trigger with phrases like "exa hello world", "exa example",
-  "exa quick start", "simple exa code".
+  Create a minimal working Exa example. Use when starting a new Exa integration, testing your setup, or learning basic Exa API patterns. Trigger with phrases like "exa hello world", "exa example", "exa quick start", "simple exa code".
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Exa Hello World
+
+This skill provides automated assistance for exa hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core Exa functionality.

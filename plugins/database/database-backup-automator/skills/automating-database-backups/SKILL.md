@@ -1,12 +1,8 @@
 ---
 name: automating-database-backups
 description: |
-  Process use when you need to automate database backup processes with scheduling and encryption.
-  This skill creates backup scripts for PostgreSQL, MySQL, MongoDB, and SQLite with compression.
-  Trigger with phrases like "automate database backups", "schedule database dumps",
-  "create backup scripts", or "implement disaster recovery for database".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(pg_dump:*), Bash(mysqldump:*), Bash(mongodump:*), Bash(cron:*)
+  Process use when you need to automate database backup processes with scheduling and encryption. This skill creates backup scripts for PostgreSQL, MySQL, MongoDB, and SQLite with compression. Trigger with phrases like "automate database backups", "...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

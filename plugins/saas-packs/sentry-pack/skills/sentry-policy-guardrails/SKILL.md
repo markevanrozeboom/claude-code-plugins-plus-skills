@@ -1,18 +1,15 @@
 ---
 name: sentry-policy-guardrails
 description: |
-  Implement governance and policy guardrails for Sentry.
-  Use when enforcing organizational standards, compliance rules,
-  or standardizing Sentry usage across teams.
-  Trigger with phrases like "sentry governance", "sentry standards",
-  "sentry policy", "enforce sentry configuration".
+  Implement governance and policy guardrails for sentry. use when enforcing organizational standards, compliance rules, or standardizing sentry usage across teams. trigger with phrases like "sentry governance", "sentry standards", "sentry policy", "...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Policy Guardrails
+
+This skill provides automated assistance for sentry policy guardrails tasks.
 
 ## Prerequisites
 

@@ -1,17 +1,15 @@
 ---
 name: code-formatter
 description: |
-  Execute automatically formats and validates code files using Prettier and other formatting tools.
-  Use when users mention "format my code", "fix formatting", "apply code style",
-  "check formatting", "make code consistent", or "clean up code formatting".
-  Handles JavaScript, TypeScript, JSON, CSS, Markdown, and many other file types. Trigger with relevant phrases based on skill purpose.
+  Execute automatically formats and validates code files using prettier and other formatting tools. use when users mention "format my code", "fix formatting", "apply code style", "check formatting", "make code consistent", or "clean up code formatti...
 allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Code Formatter
+
+This skill provides automated assistance for code formatter tasks.
 
 ## Overview
 

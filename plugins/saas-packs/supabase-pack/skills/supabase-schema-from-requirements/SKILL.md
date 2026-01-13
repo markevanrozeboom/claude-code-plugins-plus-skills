@@ -1,18 +1,15 @@
 ---
 name: supabase-schema-from-requirements
 description: |
-  Execute Supabase primary workflow: Schema from Requirements.
-  Use when Starting a new project with defined data requirements,
-  Refactoring an existing schema based on new features, or Creating migrations from specification documents.
-  Trigger with phrases like "supabase schema from requirements",
-  "generate database schema with supabase".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute supabase primary workflow: schema from requirements. use when starting a new project with defined data requirements, refactoring an existing schema based on new features, or creating migrations from specification documents. trigger with ph...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Schema from Requirements
+
+This skill provides automated assistance for supabase schema from requirements tasks.
 
 ## Overview
 Generate Supabase database schema from natural language requirements.

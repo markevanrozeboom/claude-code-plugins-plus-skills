@@ -1,12 +1,8 @@
 ---
 name: creating-ansible-playbooks
 description: |
-  Execute use when you need to work with Ansible automation.
-  This skill provides Ansible playbook creation with comprehensive guidance and automation.
-  Trigger with phrases like "create Ansible playbook", "automate with Ansible",
-  or "configure with Ansible".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(ansible:*), Bash(terraform:*)
+  Execute use when you need to work with ansible automation. this skill provides ansible playbook creation with comprehensive guidance and automation. trigger with phrases like "create ansible playbook", "automate with ansible", or "configure with a...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

@@ -1,17 +1,15 @@
 ---
 name: throttling-apis
 description: |
-  Implement API throttling policies to protect backend services from overload.
-  Use when controlling API request rates.
-  Trigger with phrases like "throttle API", "control request rate", or "add throttling".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:throttle-*)
+  Implement api throttling policies to protect backend services from overload. use when controlling api request rates. trigger with phrases like "throttle api", "control request rate", or "add throttling".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Throttling Apis
+
+This skill provides automated assistance for throttling apis tasks.
 
 ## Overview
 

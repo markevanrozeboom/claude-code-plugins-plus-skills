@@ -1,17 +1,15 @@
 ---
 name: sentry-hello-world
 description: |
-  Execute capture your first error with Sentry and verify it appears in the dashboard.
-  Use when testing Sentry integration or verifying error capture works.
-  Trigger with phrases like "test sentry", "sentry hello world",
-  "verify sentry", "first sentry error".
-allowed-tools: Read, Write, Edit, Bash(node:*), Bash(python:*), Grep
+  Execute capture your first error with sentry and verify it appears in the dashboard. use when testing sentry integration or verifying error capture works. trigger with phrases like "test sentry", "sentry hello world", "verify sentry", "first sentr...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Hello World
+
+This skill provides automated assistance for sentry hello world tasks.
 
 ## Prerequisites
 - Sentry SDK installed and initialized

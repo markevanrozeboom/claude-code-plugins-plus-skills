@@ -1,18 +1,15 @@
 ---
 name: ideogram-core-workflow-a
 description: |
-  Execute Ideogram primary workflow: Core Workflow A.
-  Use when implementing primary use case,
-  building main features, or core integration tasks.
-  Trigger with phrases like "ideogram main workflow",
-  "primary task with ideogram".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute ideogram primary workflow: core workflow a. use when implementing primary use case, building main features, or core integration tasks. trigger with phrases like "ideogram main workflow", "primary task with ideogram".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Ideogram Core Workflow A
+
+This skill provides automated assistance for ideogram core workflow a tasks.
 
 ## Overview
 Primary money-path workflow for Ideogram. This is the most common use case.

@@ -1,18 +1,15 @@
 ---
 name: vercel-load-scale
 description: |
-  Implement Vercel load testing, auto-scaling, and capacity planning strategies.
-  Use when running performance tests, configuring horizontal scaling,
-  or planning capacity for Vercel integrations.
-  Trigger with phrases like "vercel load test", "vercel scale",
-  "vercel performance test", "vercel capacity", "vercel k6", "vercel benchmark".
-allowed-tools: Read, Write, Edit, Bash(k6:*), Bash(kubectl:*)
+  Implement vercel load testing, auto-scaling, and capacity planning strategies. use when running performance tests, configuring horizontal scaling, or planning capacity for vercel integrations. trigger with phrases like "vercel load test", "vercel ...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Load Scale
+
+This skill provides automated assistance for vercel load scale tasks.
 
 ## Prerequisites
 - k6 load testing tool installed

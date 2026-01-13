@@ -1,15 +1,15 @@
 ---
-name: "cursor-git-integration"
+name: cursor-git-integration
 description: |
-  Manage integrate Git workflows with Cursor IDE. Triggers on "cursor git",
-  "git in cursor", "cursor version control", "cursor commit", "cursor branch". Use when working with cursor git integration functionality. Trigger with phrases like "cursor git integration", "cursor integration", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage integrate Git workflows with Cursor IDE. Triggers on "cursor git", "git in cursor", "cursor version control", "cursor commit", "cursor branch". Use when working with cursor git integration functionality. Trigger with phrases like "cursor gi...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Git Integration
+
+This skill provides automated assistance for cursor git integration tasks.
 
 ## Overview
 

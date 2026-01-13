@@ -1,17 +1,15 @@
 ---
 name: checking-session-security
 description: |
-  Analyze session management implementations to identify security vulnerabilities in web applications.
-  Use when you need to audit session handling, check for session fixation risks, review session timeout configurations, or validate session ID generation security.
-  Trigger with phrases like "check session security", "audit session management", "review session handling", or "session fixation vulnerability".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(code-scan:*), Bash(security-check:*)
+  Analyze session management implementations to identify security vulnerabilities in web applications. Use when you need to audit session handling, check for session fixation risks, review session timeout configurations, or validate session ID gener...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Checking Session Security
+
+This skill provides automated assistance for checking session security tasks.
 
 ## Overview
 

@@ -1,15 +1,15 @@
 ---
-name: "cursor-install-auth"
+name: cursor-install-auth
 description: |
-  Install Cursor IDE and configure authentication. Triggers on "install cursor",
-  "setup cursor", "cursor authentication", "cursor login", "cursor license". Use when working with cursor install auth functionality. Trigger with phrases like "cursor install auth", "cursor auth", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Install cursor ide and configure authentication. triggers on "install cursor", "setup cursor", "cursor authentication", "cursor login", "cursor license". use when working with cursor install auth functionality. trigger with phrases like "cursor in...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Install Auth
+
+This skill provides automated assistance for cursor install auth tasks.
 
 ## Overview
 

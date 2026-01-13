@@ -1,18 +1,15 @@
 ---
 name: exa-core-workflow-b
 description: |
-  Execute Exa secondary workflow: Core Workflow B.
-  Use when implementing secondary use case,
-  or complementing primary workflow.
-  Trigger with phrases like "exa secondary workflow",
-  "secondary task with exa".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute exa secondary workflow: core workflow b. use when implementing secondary use case, or complementing primary workflow. trigger with phrases like "exa secondary workflow", "secondary task with exa".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Exa Core Workflow B
+
+This skill provides automated assistance for exa core workflow b tasks.
 
 ## Overview
 Secondary workflow for Exa. Complements the primary workflow.

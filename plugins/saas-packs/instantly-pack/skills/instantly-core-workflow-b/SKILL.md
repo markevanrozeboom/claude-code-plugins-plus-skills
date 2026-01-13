@@ -1,18 +1,15 @@
 ---
 name: instantly-core-workflow-b
 description: |
-  Execute Instantly secondary workflow: Core Workflow B.
-  Use when implementing secondary use case,
-  or complementing primary workflow.
-  Trigger with phrases like "instantly secondary workflow",
-  "secondary task with instantly".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute instantly secondary workflow: core workflow b. use when implementing secondary use case, or complementing primary workflow. trigger with phrases like "instantly secondary workflow", "secondary task with instantly".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Instantly Core Workflow B
+
+This skill provides automated assistance for instantly core workflow b tasks.
 
 ## Overview
 Secondary workflow for Instantly. Complements the primary workflow.

@@ -1,17 +1,15 @@
 ---
 name: versioning-apis
 description: |
-  Implement API versioning with backward compatibility, deprecation notices, and migration paths.
-  Use when managing API versions and backward compatibility.
-  Trigger with phrases like "version the API", "manage API versions", or "handle API versioning".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:version-*)
+  Implement api versioning with backward compatibility, deprecation notices, and migration paths. use when managing api versions and backward compatibility. trigger with phrases like "version the api", "manage api versions", or "handle api versioning".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Versioning Apis
+
+This skill provides automated assistance for versioning apis tasks.
 
 ## Overview
 

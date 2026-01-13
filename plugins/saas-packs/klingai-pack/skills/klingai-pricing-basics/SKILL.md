@@ -1,16 +1,15 @@
 ---
 name: klingai-pricing-basics
 description: |
-  Manage understand Kling AI pricing, credits, and cost optimization. Use when budgeting or optimizing
-  costs for video generation. Trigger with phrases like 'kling ai pricing', 'klingai credits',
-  'kling ai cost', 'klingai budget'.
+  Manage understand Kling AI pricing, credits, and cost optimization. Use when budgeting or optimizing costs for video generation. Trigger with phrases like 'kling ai pricing', 'klingai credits', 'kling ai cost', 'klingai budget'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Pricing Basics
+
+This skill provides automated assistance for klingai pricing basics tasks.
 
 ## Overview
 

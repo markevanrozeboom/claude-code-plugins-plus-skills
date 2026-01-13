@@ -1,18 +1,15 @@
 ---
 name: supabase-common-errors
 description: |
-  Execute diagnose and fix Supabase common errors and exceptions.
-  Use when encountering Supabase errors, debugging failed requests,
-  or troubleshooting integration issues.
-  Trigger with phrases like "supabase error", "fix supabase",
-  "supabase not working", "debug supabase".
-allowed-tools: Read, Grep, Bash(curl:*)
+  Execute diagnose and fix supabase common errors and exceptions. use when encountering supabase errors, debugging failed requests, or troubleshooting integration issues. trigger with phrases like "supabase error", "fix supabase", "supabase not work...
+allowed-tools: Read, Grep, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Common Errors
+
+This skill provides automated assistance for supabase common errors tasks.
 
 ## Prerequisites
 - Supabase SDK installed

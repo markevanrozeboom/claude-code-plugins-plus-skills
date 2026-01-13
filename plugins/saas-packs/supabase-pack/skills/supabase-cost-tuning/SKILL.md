@@ -1,18 +1,15 @@
 ---
 name: supabase-cost-tuning
 description: |
-  Optimize Supabase costs through tier selection, sampling, and usage monitoring.
-  Use when analyzing Supabase billing, reducing API costs,
-  or implementing usage monitoring and budget alerts.
-  Trigger with phrases like "supabase cost", "supabase billing",
-  "reduce supabase costs", "supabase pricing", "supabase expensive", "supabase budget".
+  Optimize Supabase costs through tier selection, sampling, and usage monitoring. Use when analyzing Supabase billing, reducing API costs, or implementing usage monitoring and budget alerts. Trigger with phrases like "supabase cost", "supabase billi...
 allowed-tools: Read, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Cost Tuning
+
+This skill provides automated assistance for supabase cost tuning tasks.
 
 ## Prerequisites
 - Access to Supabase billing dashboard

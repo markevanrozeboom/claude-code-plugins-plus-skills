@@ -1,17 +1,15 @@
 ---
 name: optimizing-defi-yields
 description: |
-  Execute find and compare DeFi yield opportunities across protocols with APY calculations.
-  Use when finding optimal DeFi yield opportunities.
-  Trigger with phrases like "find yield", "optimize returns", or "compare APY".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:yield-*)
+  Execute find and compare defi yield opportunities across protocols with apy calculations. use when finding optimal defi yield opportunities. trigger with phrases like "find yield", "optimize returns", or "compare apy".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Optimizing Defi Yields
+
+This skill provides automated assistance for optimizing defi yields tasks.
 
 ## Overview
 

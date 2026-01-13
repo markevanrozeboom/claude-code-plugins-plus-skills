@@ -1,18 +1,15 @@
 ---
 name: sentry-debug-bundle
 description: |
-  Execute collect debug information for Sentry support tickets.
-  Use when preparing support requests, debugging complex issues,
-  or gathering diagnostic information.
-  Trigger with phrases like "sentry debug info", "sentry support ticket",
-  "gather sentry diagnostics", "sentry debug bundle".
-allowed-tools: Read, Bash(npm:*), Bash(node:*), Grep
+  Execute collect debug information for sentry support tickets. use when preparing support requests, debugging complex issues, or gathering diagnostic information. trigger with phrases like "sentry debug info", "sentry support ticket", "gather sentr...
+allowed-tools: Read, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Debug Bundle
+
+This skill provides automated assistance for sentry debug bundle tasks.
 
 ## Prerequisites
 

@@ -1,18 +1,15 @@
 ---
 name: vercel-edge-functions
 description: |
-  Execute Vercel secondary workflow: Edge Functions.
-  Use when API routes with minimal latency,
-  or complementing primary workflow.
-  Trigger with phrases like "vercel edge function",
-  "deploy edge function with vercel".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute vercel secondary workflow: edge functions. use when api routes with minimal latency, or complementing primary workflow. trigger with phrases like "vercel edge function", "deploy edge function with vercel".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Edge Functions
+
+This skill provides automated assistance for vercel edge functions tasks.
 
 ## Overview
 Build and deploy Edge Functions for ultra-low latency at the edge.

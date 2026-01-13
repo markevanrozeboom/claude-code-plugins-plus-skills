@@ -1,15 +1,15 @@
 ---
-name: "cursor-sso-integration"
+name: cursor-sso-integration
 description: |
-  Configure SSO and enterprise authentication in Cursor. Triggers on "cursor sso",
-  "cursor saml", "cursor oauth", "enterprise cursor auth", "cursor okta". Use when working with cursor sso integration functionality. Trigger with phrases like "cursor sso integration", "cursor integration", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Configure SSO and enterprise authentication in Cursor. Triggers on "cursor sso", "cursor saml", "cursor oauth", "enterprise cursor auth", "cursor okta". Use when working with cursor sso integration functionality. Trigger with phrases like "cursor ...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Sso Integration
+
+This skill provides automated assistance for cursor sso integration tasks.
 
 ## Overview
 

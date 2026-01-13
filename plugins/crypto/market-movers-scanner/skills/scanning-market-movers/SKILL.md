@@ -1,17 +1,15 @@
 ---
 name: scanning-market-movers
 description: |
-  Detect significant price movements and unusual volume across crypto markets.
-  Use when tracking significant price movements.
-  Trigger with phrases like "scan market movers", "check biggest gainers", or "find pumps".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:movers-*)
+  Detect significant price movements and unusual volume across crypto markets. use when tracking significant price movements. trigger with phrases like "scan market movers", "check biggest gainers", or "find pumps".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Scanning Market Movers
+
+This skill provides automated assistance for scanning market movers tasks.
 
 ## Overview
 

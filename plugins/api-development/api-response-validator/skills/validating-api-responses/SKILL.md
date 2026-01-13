@@ -1,17 +1,15 @@
 ---
 name: validating-api-responses
 description: |
-  Validate API responses against schemas to ensure contract compliance and data integrity.
-  Use when ensuring API response correctness.
-  Trigger with phrases like "validate responses", "check API responses", or "verify response format".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(api:validate-*)
+  Validate API responses against schemas to ensure contract compliance and data integrity. Use when ensuring API response correctness. Trigger with phrases like "validate responses", "check API responses", or "verify response format".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Validating Api Responses
+
+This skill provides automated assistance for validating api responses tasks.
 
 ## Overview
 

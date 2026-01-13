@@ -1,18 +1,15 @@
 ---
 name: vercel-webhooks-events
 description: |
-  Implement Vercel webhook signature validation and event handling.
-  Use when setting up webhook endpoints, implementing signature verification,
-  or handling Vercel event notifications securely.
-  Trigger with phrases like "vercel webhook", "vercel events",
-  "vercel webhook signature", "handle vercel events", "vercel notifications".
-allowed-tools: Read, Write, Edit, Bash(curl:*)
+  Implement vercel webhook signature validation and event handling. use when setting up webhook endpoints, implementing signature verification, or handling vercel event notifications securely. trigger with phrases like "vercel webhook", "vercel even...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Webhooks Events
+
+This skill provides automated assistance for vercel webhooks events tasks.
 
 ## Prerequisites
 - Vercel webhook secret configured

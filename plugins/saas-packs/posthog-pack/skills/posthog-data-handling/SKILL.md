@@ -1,18 +1,15 @@
 ---
 name: posthog-data-handling
 description: |
-  Implement PostHog PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for PostHog integrations.
-  Trigger with phrases like "posthog data", "posthog PII",
-  "posthog GDPR", "posthog data retention", "posthog privacy", "posthog CCPA".
+  Implement posthog pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for posthog integrati...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # PostHog Data Handling
+
+This skill provides automated assistance for posthog data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with PostHog.

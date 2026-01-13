@@ -1,15 +1,15 @@
 ---
-name: "cursor-model-selection"
+name: cursor-model-selection
 description: |
-  Configure and select AI models in Cursor. Triggers on "cursor model",
-  "cursor gpt", "cursor claude", "change cursor model", "cursor ai model". Use when working with cursor model selection functionality. Trigger with phrases like "cursor model selection", "cursor selection", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Configure and select AI models in Cursor. Triggers on "cursor model", "cursor gpt", "cursor claude", "change cursor model", "cursor ai model". Use when working with cursor model selection functionality. Trigger with phrases like "cursor model sele...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Model Selection
+
+This skill provides automated assistance for cursor model selection tasks.
 
 ## Overview
 

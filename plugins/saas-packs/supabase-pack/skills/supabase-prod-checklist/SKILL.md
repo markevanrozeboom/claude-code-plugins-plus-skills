@@ -1,18 +1,15 @@
 ---
 name: supabase-prod-checklist
 description: |
-  Execute Supabase production deployment checklist and rollback procedures.
-  Use when deploying Supabase integrations to production, preparing for launch,
-  or implementing go-live procedures.
-  Trigger with phrases like "supabase production", "deploy supabase",
-  "supabase go-live", "supabase launch checklist".
-allowed-tools: Read, Bash(kubectl:*), Bash(curl:*), Grep
+  Execute supabase production deployment checklist and rollback procedures. use when deploying supabase integrations to production, preparing for launch, or implementing go-live procedures. trigger with phrases like "supabase production", "deploy su...
+allowed-tools: Read, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Prod Checklist
+
+This skill provides automated assistance for supabase prod checklist tasks.
 
 ## Prerequisites
 - Staging environment tested and verified

@@ -1,11 +1,8 @@
 ---
 name: running-integration-tests
 description: |
-  Execute integration tests validating component interactions and system integration.
-  Use when performing specialized testing.
-  Trigger with phrases like "run integration tests", "test integration", or "validate component interactions".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(test:integration-*)
+  Execute integration tests validating component interactions and system integration. use when performing specialized testing. trigger with phrases like "run integration tests", "test integration", or "validate component interactions".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

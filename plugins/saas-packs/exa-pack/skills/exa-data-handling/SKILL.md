@@ -1,18 +1,15 @@
 ---
 name: exa-data-handling
 description: |
-  Implement Exa PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Exa integrations.
-  Trigger with phrases like "exa data", "exa PII",
-  "exa GDPR", "exa data retention", "exa privacy", "exa CCPA".
+  Implement exa pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for exa integrations. tri...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Exa Data Handling
+
+This skill provides automated assistance for exa data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Exa.

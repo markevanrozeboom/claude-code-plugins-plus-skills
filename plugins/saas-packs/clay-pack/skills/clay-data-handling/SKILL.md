@@ -1,18 +1,15 @@
 ---
 name: clay-data-handling
 description: |
-  Implement Clay PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Clay integrations.
-  Trigger with phrases like "clay data", "clay PII",
-  "clay GDPR", "clay data retention", "clay privacy", "clay CCPA".
+  Implement clay pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for clay integrations. t...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Clay Data Handling
+
+This skill provides automated assistance for clay data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Clay.

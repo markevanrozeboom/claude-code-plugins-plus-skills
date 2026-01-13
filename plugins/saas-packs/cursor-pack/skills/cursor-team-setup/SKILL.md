@@ -1,15 +1,15 @@
 ---
-name: "cursor-team-setup"
+name: cursor-team-setup
 description: |
-  Configure set up Cursor for teams and organizations. Triggers on "cursor team",
-  "cursor organization", "cursor business", "cursor enterprise setup". Use when working with cursor team setup functionality. Trigger with phrases like "cursor team setup", "cursor setup", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Configure set up Cursor for teams and organizations. Triggers on "cursor team", "cursor organization", "cursor business", "cursor enterprise setup". Use when working with cursor team setup functionality. Trigger with phrases like "cursor team setu...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Team Setup
+
+This skill provides automated assistance for cursor team setup tasks.
 
 ## Overview
 

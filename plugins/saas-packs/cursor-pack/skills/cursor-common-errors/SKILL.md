@@ -1,15 +1,15 @@
 ---
-name: "cursor-common-errors"
+name: cursor-common-errors
 description: |
-  Execute troubleshoot common Cursor IDE errors and issues. Triggers on "cursor error",
-  "cursor not working", "cursor issue", "cursor problem", "fix cursor". Use when working with cursor common errors functionality. Trigger with phrases like "cursor common errors", "cursor errors", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Execute troubleshoot common cursor ide errors and issues. triggers on "cursor error", "cursor not working", "cursor issue", "cursor problem", "fix cursor". use when working with cursor common errors functionality. trigger with phrases like "cursor...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Common Errors
+
+This skill provides automated assistance for cursor common errors tasks.
 
 ## Overview
 

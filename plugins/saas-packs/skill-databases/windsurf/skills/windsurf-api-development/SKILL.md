@@ -1,16 +1,15 @@
 ---
-name: "windsurf-api-development"
+name: windsurf-api-development
 description: |
-  Generate API clients and documentation with Cascade. Activate when users mention
-  "generate api client", "api documentation", "openapi generation", "sdk generation",
-  or "api integration". Handles API development workflows. Use when working with APIs or building integrations. Trigger with phrases like "windsurf api development", "windsurf development", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*),Grep"
+  Generate API clients and documentation with Cascade. Activate when users mention "generate api client", "api documentation", "openapi generation", "sdk generation", or "api integration". Handles API development workflows. Use when working with API...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Api Development
+
+This skill provides automated assistance for windsurf api development tasks.
 
 ## Overview
 

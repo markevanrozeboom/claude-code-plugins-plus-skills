@@ -1,17 +1,15 @@
 ---
 name: auditing-wallet-security
 description: |
-  Execute review crypto wallet security including private key management and transaction signing.
-  Use when auditing wallet security practices.
-  Trigger with phrases like "audit wallet", "check security", or "verify signatures".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:wallet-*)
+  Execute review crypto wallet security including private key management and transaction signing. use when auditing wallet security practices. trigger with phrases like "audit wallet", "check security", or "verify signatures".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Auditing Wallet Security
+
+This skill provides automated assistance for auditing wallet security tasks.
 
 ## Overview
 

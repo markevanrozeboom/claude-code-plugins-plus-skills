@@ -1,18 +1,15 @@
 ---
 name: firecrawl-hello-world
 description: |
-  Create a minimal working FireCrawl example.
-  Use when starting a new FireCrawl integration, testing your setup,
-  or learning basic FireCrawl API patterns.
-  Trigger with phrases like "firecrawl hello world", "firecrawl example",
-  "firecrawl quick start", "simple firecrawl code".
+  Create a minimal working FireCrawl example. Use when starting a new FireCrawl integration, testing your setup, or learning basic FireCrawl API patterns. Trigger with phrases like "firecrawl hello world", "firecrawl example", "firecrawl quick start...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # FireCrawl Hello World
+
+This skill provides automated assistance for firecrawl hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core FireCrawl functionality.

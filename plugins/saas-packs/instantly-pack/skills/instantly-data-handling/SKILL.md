@@ -1,18 +1,15 @@
 ---
 name: instantly-data-handling
 description: |
-  Implement Instantly PII handling, data retention, and GDPR/CCPA compliance patterns.
-  Use when handling sensitive data, implementing data redaction, configuring retention policies,
-  or ensuring compliance with privacy regulations for Instantly integrations.
-  Trigger with phrases like "instantly data", "instantly PII",
-  "instantly GDPR", "instantly data retention", "instantly privacy", "instantly CCPA".
+  Implement instantly pii handling, data retention, and gdpr/ccpa compliance patterns. use when handling sensitive data, implementing data redaction, configuring retention policies, or ensuring compliance with privacy regulations for instantly integ...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Instantly Data Handling
+
+This skill provides automated assistance for instantly data handling tasks.
 
 ## Overview
 Handle sensitive data correctly when integrating with Instantly.

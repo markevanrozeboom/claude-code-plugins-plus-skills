@@ -1,16 +1,15 @@
 ---
 name: klingai-cost-controls
 description: |
-  Implement cost controls and budget management for Kling AI. Use when managing spending limits,
-  tracking costs, or preventing budget overruns. Trigger with phrases like 'klingai cost',
-  'kling ai budget', 'klingai spending', 'video generation costs'.
+  Implement cost controls and budget management for kling ai. use when managing spending limits, tracking costs, or preventing budget overruns. trigger with phrases like 'klingai cost', 'kling ai budget', 'klingai spending', 'video generation costs'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Cost Controls
+
+This skill provides automated assistance for klingai cost controls tasks.
 
 ## Overview
 

@@ -1,16 +1,15 @@
 ---
-name: "windsurf-extension-pack"
+name: windsurf-extension-pack
 description: |
-  Install and configure essential Windsurf extensions for productivity. Activate when users mention
-  "install extensions", "setup windsurf plugins", "configure extensions", "extension recommendations",
-  or "productivity extensions". Handles extension installation and configuration. Use when working with windsurf extension pack functionality. Trigger with phrases like "windsurf extension pack", "windsurf pack", "windsurf".
-allowed-tools: "Read,Write,Bash(cmd:*)"
+  Install and configure essential windsurf extensions for productivity. activate when users mention "install extensions", "setup windsurf plugins", "configure extensions", "extension recommendations", or "productivity extensions". handles extension ...
+allowed-tools: Read, Write, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Extension Pack
+
+This skill provides automated assistance for windsurf extension pack tasks.
 
 ## Overview
 

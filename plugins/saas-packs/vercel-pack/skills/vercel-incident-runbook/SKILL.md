@@ -1,18 +1,15 @@
 ---
 name: vercel-incident-runbook
 description: |
-  Execute Vercel incident response procedures with triage, mitigation, and postmortem.
-  Use when responding to Vercel-related outages, investigating errors,
-  or running post-incident reviews for Vercel integration failures.
-  Trigger with phrases like "vercel incident", "vercel outage",
-  "vercel down", "vercel on-call", "vercel emergency", "vercel broken".
-allowed-tools: Read, Grep, Bash(kubectl:*), Bash(curl:*)
+  Execute vercel incident response procedures with triage, mitigation, and postmortem. use when responding to vercel-related outages, investigating errors, or running post-incident reviews for vercel integration failures. trigger with phrases like "...
+allowed-tools: Read, Grep, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Incident Runbook
+
+This skill provides automated assistance for vercel incident runbook tasks.
 
 ## Prerequisites
 - Access to Vercel dashboard and status page

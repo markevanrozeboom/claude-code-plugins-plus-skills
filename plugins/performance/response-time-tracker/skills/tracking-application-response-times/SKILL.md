@@ -1,10 +1,11 @@
 ---
 name: tracking-application-response-times
-description: Track and optimize application response times across API endpoints, database queries, and service calls. Use when monitoring performance or identifying bottlenecks. Trigger with phrases like "track response times", "monitor API performance", or "analyze latency".
+description: |
+  Track and optimize application response times across api endpoints, database queries, and service calls. use when monitoring performance or identifying bottlenecks. trigger with phrases like "track response times", "monitor api performance", or "a...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
-allowed-tools: "Read, Write, Edit, Grep, Glob, Bash(monitoring:*), Bash(metrics:*)"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Response Time Tracker
 

@@ -1,12 +1,8 @@
 ---
 name: validating-database-integrity
 description: |
-  Process use when you need to ensure database integrity through comprehensive data validation.
-  This skill validates data types, ranges, formats, referential integrity, and business rules.
-  Trigger with phrases like "validate database data", "implement data validation rules",
-  "enforce data integrity constraints", or "validate data formats".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*)
+  Process use when you need to ensure database integrity through comprehensive data validation. This skill validates data types, ranges, formats, referential integrity, and business rules. Trigger with phrases like "validate database data", "impleme...
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

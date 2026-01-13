@@ -1,12 +1,8 @@
 ---
 name: managing-database-replication
 description: |
-  Process use when you need to work with database scalability.
-  This skill provides replication and sharding with comprehensive guidance and automation.
-  Trigger with phrases like "set up replication", "implement sharding",
-  or "scale database".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(psql:*), Bash(mysql:*), Bash(mongosh:*)
+  Process use when you need to work with database scalability. This skill provides replication and sharding with comprehensive guidance and automation. Trigger with phrases like "set up replication", "implement sharding", or "scale database".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT

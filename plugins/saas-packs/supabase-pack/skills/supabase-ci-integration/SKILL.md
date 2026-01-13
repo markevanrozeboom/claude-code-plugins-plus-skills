@@ -1,18 +1,15 @@
 ---
 name: supabase-ci-integration
 description: |
-  Configure Supabase CI/CD integration with GitHub Actions and testing.
-  Use when setting up automated testing, configuring CI pipelines,
-  or integrating Supabase tests into your build process.
-  Trigger with phrases like "supabase CI", "supabase GitHub Actions",
-  "supabase automated tests", "CI supabase".
-allowed-tools: Read, Write, Edit, Bash(gh:*)
+  Configure Supabase CI/CD integration with GitHub Actions and testing. Use when setting up automated testing, configuring CI pipelines, or integrating Supabase tests into your build process. Trigger with phrases like "supabase CI", "supabase GitHub...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Ci Integration
+
+This skill provides automated assistance for supabase ci integration tasks.
 
 ## Prerequisites
 - GitHub repository with Actions enabled

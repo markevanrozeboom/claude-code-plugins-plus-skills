@@ -1,18 +1,15 @@
 ---
 name: supabase-local-dev-loop
 description: |
-  Configure Supabase local development with hot reload and testing.
-  Use when setting up a development environment, configuring test workflows,
-  or establishing a fast iteration cycle with Supabase.
-  Trigger with phrases like "supabase dev setup", "supabase local development",
-  "supabase dev environment", "develop with supabase".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pnpm:*), Grep
+  Configure Supabase local development with hot reload and testing. Use when setting up a development environment, configuring test workflows, or establishing a fast iteration cycle with Supabase. Trigger with phrases like "supabase dev setup", "sup...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Local Dev Loop
+
+This skill provides automated assistance for supabase local dev loop tasks.
 
 ## Prerequisites
 - Completed `supabase-install-auth` setup

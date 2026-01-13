@@ -1,10 +1,11 @@
 ---
 name: scanning-input-validation-practices
-description: Scan for input validation vulnerabilities and injection risks. Use when reviewing user input handling. Trigger with 'scan input validation', 'check injection vulnerabilities', or 'validate sanitization'.
+description: |
+  Scan for input validation vulnerabilities and injection risks. use when reviewing user input handling. trigger with 'scan input validation', 'check injection vulnerabilities', or 'validate sanitization'.
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
-allowed-tools: "Read, Write, Edit, Grep, Glob, Bash(security:*), Bash(scan:*), Bash(audit:*)"
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
 # Input Validation Scanner
 

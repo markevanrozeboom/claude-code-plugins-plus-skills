@@ -1,16 +1,15 @@
 ---
 name: klingai-camera-control
 description: |
-  Manage control camera movements in Kling AI video generation. Use when creating cinematic effects,
-  dynamic shots, or specific camera movements. Trigger with phrases like 'klingai camera',
-  'kling ai camera motion', 'klingai cinematic', 'klingai pan zoom'.
+  Manage control camera movements in Kling AI video generation. Use when creating cinematic effects, dynamic shots, or specific camera movements. Trigger with phrases like 'klingai camera', 'kling ai camera motion', 'klingai cinematic', 'klingai pan...
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Camera Control
+
+This skill provides automated assistance for klingai camera control tasks.
 
 ## Overview
 

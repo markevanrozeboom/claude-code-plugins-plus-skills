@@ -7,8 +7,9 @@ version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Vertex Engine Inspector
+
+This skill provides automated assistance for vertex engine inspector tasks.
 
 ## Overview
 

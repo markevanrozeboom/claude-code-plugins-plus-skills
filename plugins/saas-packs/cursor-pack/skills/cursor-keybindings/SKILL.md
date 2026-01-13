@@ -1,15 +1,15 @@
 ---
-name: "cursor-keybindings"
+name: cursor-keybindings
 description: |
-  Manage master Cursor keyboard shortcuts and customize keybindings. Triggers on "cursor shortcuts",
-  "cursor keybindings", "cursor keyboard", "cursor hotkeys", "cursor commands". Use when working with cursor keybindings functionality. Trigger with phrases like "cursor keybindings", "cursor keybindings", "cursor".
-allowed-tools: "Read, Write, Edit, Bash(cmd:*)"
+  Manage master Cursor keyboard shortcuts and customize keybindings. Triggers on "cursor shortcuts", "cursor keybindings", "cursor keyboard", "cursor hotkeys", "cursor commands". Use when working with cursor keybindings functionality. Trigger with p...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Cursor Keybindings
+
+This skill provides automated assistance for cursor keybindings tasks.
 
 ## Overview
 

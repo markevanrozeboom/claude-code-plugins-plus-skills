@@ -1,18 +1,15 @@
 ---
 name: vercel-architecture-variants
 description: |
-  Execute choose and implement Vercel validated architecture blueprints for different scales.
-  Use when designing new Vercel integrations, choosing between monolith/service/microservice
-  architectures, or planning migration paths for Vercel applications.
-  Trigger with phrases like "vercel architecture", "vercel blueprint",
-  "how to structure vercel", "vercel project layout", "vercel microservice".
+  Execute choose and implement vercel validated architecture blueprints for different scales. use when designing new vercel integrations, choosing between monolith/service/microservice architectures, or planning migration paths for vercel applicatio...
 allowed-tools: Read, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Architecture Variants
+
+This skill provides automated assistance for vercel architecture variants tasks.
 
 ## Prerequisites
 - Understanding of team size and DAU requirements

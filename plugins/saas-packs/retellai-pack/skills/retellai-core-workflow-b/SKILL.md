@@ -1,18 +1,15 @@
 ---
 name: retellai-core-workflow-b
 description: |
-  Execute Retell AI secondary workflow: Core Workflow B.
-  Use when implementing secondary use case,
-  or complementing primary workflow.
-  Trigger with phrases like "retellai secondary workflow",
-  "secondary task with retellai".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute retell ai secondary workflow: core workflow b. use when implementing secondary use case, or complementing primary workflow. trigger with phrases like "retellai secondary workflow", "secondary task with retellai".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Retell AI Core Workflow B
+
+This skill provides automated assistance for retellai core workflow b tasks.
 
 ## Overview
 Secondary workflow for Retell AI. Complements the primary workflow.

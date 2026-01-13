@@ -1,18 +1,15 @@
 ---
 name: sentry-cost-tuning
 description: |
-  Optimize Sentry costs and event volume.
-  Use when managing Sentry billing, reducing event volume,
-  or optimizing quota usage.
-  Trigger with phrases like "reduce sentry costs", "sentry billing",
-  "sentry quota", "optimize sentry spend".
+  Optimize Sentry costs and event volume. Use when managing Sentry billing, reducing event volume, or optimizing quota usage. Trigger with phrases like "reduce sentry costs", "sentry billing", "sentry quota", "optimize sentry spend".
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Cost Tuning
+
+This skill provides automated assistance for sentry cost tuning tasks.
 
 ## Prerequisites
 

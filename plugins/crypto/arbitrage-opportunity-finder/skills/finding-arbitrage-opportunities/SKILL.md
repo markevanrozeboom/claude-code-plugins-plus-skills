@@ -1,17 +1,15 @@
 ---
 name: finding-arbitrage-opportunities
 description: |
-  Detect profitable arbitrage opportunities across exchanges and DEXs in real-time.
-  Use when discovering profitable arbitrage across exchanges.
-  Trigger with phrases like "find arbitrage", "scan for arb opportunities", or "check arbitrage".
-  
-allowed-tools: Read, Write, Edit, Grep, Glob, Bash(crypto:arbitrage-*)
+  Detect profitable arbitrage opportunities across exchanges and dexs in real-time. use when discovering profitable arbitrage across exchanges. trigger with phrases like "find arbitrage", "scan for arb opportunities", or "check arbitrage".
+allowed-tools: Read, Write, Edit, Grep, Glob, Bash(cmd:*)
 version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Finding Arbitrage Opportunities
+
+This skill provides automated assistance for finding arbitrage opportunities tasks.
 
 ## Overview
 

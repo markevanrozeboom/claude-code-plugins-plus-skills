@@ -1,18 +1,15 @@
 ---
 name: vercel-reliability-patterns
 description: |
-  Implement Vercel reliability patterns including circuit breakers, idempotency, and graceful degradation.
-  Use when building fault-tolerant Vercel integrations, implementing retry strategies,
-  or adding resilience to production Vercel services.
-  Trigger with phrases like "vercel reliability", "vercel circuit breaker",
-  "vercel idempotent", "vercel resilience", "vercel fallback", "vercel bulkhead".
+  Implement vercel reliability patterns including circuit breakers, idempotency, and graceful degradation. use when building fault-tolerant vercel integrations, implementing retry strategies, or adding resilience to production vercel services. trigg...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Vercel Reliability Patterns
+
+This skill provides automated assistance for vercel reliability patterns tasks.
 
 ## Prerequisites
 - Understanding of circuit breaker pattern

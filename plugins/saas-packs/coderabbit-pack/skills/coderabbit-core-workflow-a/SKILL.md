@@ -1,18 +1,15 @@
 ---
 name: coderabbit-core-workflow-a
 description: |
-  Execute CodeRabbit primary workflow: Core Workflow A.
-  Use when implementing primary use case,
-  building main features, or core integration tasks.
-  Trigger with phrases like "coderabbit main workflow",
-  "primary task with coderabbit".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Grep
+  Execute coderabbit primary workflow: core workflow a. use when implementing primary use case, building main features, or core integration tasks. trigger with phrases like "coderabbit main workflow", "primary task with coderabbit".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # CodeRabbit Core Workflow A
+
+This skill provides automated assistance for coderabbit core workflow a tasks.
 
 ## Overview
 Primary money-path workflow for CodeRabbit. This is the most common use case.

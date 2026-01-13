@@ -1,16 +1,15 @@
 ---
-name: "windsurf-audit-logging"
+name: windsurf-audit-logging
 description: |
-  Configure AI interaction audit logging for compliance. Activate when users mention
-  "audit logging", "compliance logging", "ai interaction logs", "security audit",
-  or "activity tracking". Handles compliance and audit configuration. Use when analyzing or auditing windsurf audit logging. Trigger with phrases like "windsurf audit logging", "windsurf logging", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*)"
+  Configure AI interaction audit logging for compliance. Activate when users mention "audit logging", "compliance logging", "ai interaction logs", "security audit", or "activity tracking". Handles compliance and audit configuration. Use when analyzi...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Audit Logging
+
+This skill provides automated assistance for windsurf audit logging tasks.
 
 ## Overview
 

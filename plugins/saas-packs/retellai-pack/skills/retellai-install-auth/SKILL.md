@@ -1,18 +1,15 @@
 ---
 name: retellai-install-auth
 description: |
-  Install and configure Retell AI SDK/CLI authentication.
-  Use when setting up a new Retell AI integration, configuring API keys,
-  or initializing Retell AI in your project.
-  Trigger with phrases like "install retellai", "setup retellai",
-  "retellai auth", "configure retellai API key".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
+  Install and configure retell ai sdk/cli authentication. use when setting up a new retell ai integration, configuring api keys, or initializing retell ai in your project. trigger with phrases like "install retellai", "setup retellai", "retellai aut...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Retell AI Install & Auth
+
+This skill provides automated assistance for retellai install auth tasks.
 
 ## Overview
 Set up Retell AI SDK/CLI and configure authentication credentials.

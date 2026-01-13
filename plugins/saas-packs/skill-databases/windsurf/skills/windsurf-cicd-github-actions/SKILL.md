@@ -1,16 +1,15 @@
 ---
-name: "windsurf-cicd-github-actions"
+name: windsurf-cicd-github-actions
 description: |
-  Generate and maintain GitHub Actions with Cascade assistance. Activate when users mention
-  "github actions", "ci/cd pipeline", "workflow automation", "continuous integration",
-  or "deployment pipeline". Handles CI/CD configuration with AI assistance. Use when working with windsurf cicd github actions functionality. Trigger with phrases like "windsurf cicd github actions", "windsurf actions", "windsurf".
-allowed-tools: "Read,Write,Edit,Bash(cmd:*),Grep"
+  Generate and maintain GitHub Actions with Cascade assistance. Activate when users mention "github actions", "ci/cd pipeline", "workflow automation", "continuous integration", or "deployment pipeline". Handles CI/CD configuration with AI assistance...
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
+author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
-author: "Jeremy Longshore <jeremy@intentsolutions.io>"
 ---
-
 # Windsurf Cicd Github Actions
+
+This skill provides automated assistance for windsurf cicd github actions tasks.
 
 ## Overview
 

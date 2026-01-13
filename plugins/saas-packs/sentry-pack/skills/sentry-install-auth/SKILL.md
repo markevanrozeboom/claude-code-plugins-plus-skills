@@ -1,18 +1,15 @@
 ---
 name: sentry-install-auth
 description: |
-  Install and configure Sentry SDK authentication.
-  Use when setting up a new Sentry integration, configuring DSN,
-  or initializing Sentry in your project.
-  Trigger with phrases like "install sentry", "setup sentry",
-  "sentry auth", "configure sentry DSN".
-allowed-tools: Read, Write, Edit, Bash(npm:*), Bash(pip:*), Grep
+  Install and configure sentry sdk authentication. use when setting up a new sentry integration, configuring dsn, or initializing sentry in your project. trigger with phrases like "install sentry", "setup sentry", "sentry auth", "configure sentry dsn".
+allowed-tools: Read, Write, Edit, Bash(cmd:*), Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Sentry Install Auth
+
+This skill provides automated assistance for sentry install auth tasks.
 
 ## Prerequisites
 - Node.js 18+ or Python 3.10+

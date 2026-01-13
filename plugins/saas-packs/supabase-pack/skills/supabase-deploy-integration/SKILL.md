@@ -1,18 +1,15 @@
 ---
 name: supabase-deploy-integration
 description: |
-  Deploy Supabase integrations to Vercel, Fly.io, and Cloud Run platforms.
-  Use when deploying Supabase-powered applications to production,
-  configuring platform-specific secrets, or setting up deployment pipelines.
-  Trigger with phrases like "deploy supabase", "supabase Vercel",
-  "supabase production deploy", "supabase Cloud Run", "supabase Fly.io".
-allowed-tools: Read, Write, Edit, Bash(vercel:*), Bash(fly:*), Bash(gcloud:*)
+  Deploy Supabase integrations to Vercel, Fly.io, and Cloud Run platforms. Use when deploying Supabase-powered applications to production, configuring platform-specific secrets, or setting up deployment pipelines. Trigger with phrases like "deploy s...
+allowed-tools: Read, Write, Edit, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Deploy Integration
+
+This skill provides automated assistance for supabase deploy integration tasks.
 
 ## Prerequisites
 - Supabase API keys for production environment

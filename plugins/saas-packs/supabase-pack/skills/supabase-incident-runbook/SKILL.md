@@ -1,18 +1,15 @@
 ---
 name: supabase-incident-runbook
 description: |
-  Execute Supabase incident response procedures with triage, mitigation, and postmortem.
-  Use when responding to Supabase-related outages, investigating errors,
-  or running post-incident reviews for Supabase integration failures.
-  Trigger with phrases like "supabase incident", "supabase outage",
-  "supabase down", "supabase on-call", "supabase emergency", "supabase broken".
-allowed-tools: Read, Grep, Bash(kubectl:*), Bash(curl:*)
+  Execute supabase incident response procedures with triage, mitigation, and postmortem. use when responding to supabase-related outages, investigating errors, or running post-incident reviews for supabase integration failures. trigger with phrases ...
+allowed-tools: Read, Grep, Bash(cmd:*)
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Incident Runbook
+
+This skill provides automated assistance for supabase incident runbook tasks.
 
 ## Prerequisites
 - Access to Supabase dashboard and status page

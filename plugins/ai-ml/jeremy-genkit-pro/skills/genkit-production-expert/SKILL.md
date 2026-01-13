@@ -7,8 +7,9 @@ version: 1.0.0
 author: Jeremy Longshore <jeremy@intentsolutions.io>
 license: MIT
 ---
-
 # Genkit Production Expert
+
+This skill provides automated assistance for genkit production expert tasks.
 
 ## Overview
 

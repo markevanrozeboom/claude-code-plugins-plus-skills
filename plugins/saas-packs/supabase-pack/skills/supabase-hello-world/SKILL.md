@@ -1,18 +1,15 @@
 ---
 name: supabase-hello-world
 description: |
-  Create a minimal working Supabase example.
-  Use when starting a new Supabase integration, testing your setup,
-  or learning basic Supabase API patterns.
-  Trigger with phrases like "supabase hello world", "supabase example",
-  "supabase quick start", "simple supabase code".
+  Create a minimal working Supabase example. Use when starting a new Supabase integration, testing your setup, or learning basic Supabase API patterns. Trigger with phrases like "supabase hello world", "supabase example", "supabase quick start", "si...
 allowed-tools: Read, Write, Edit
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Supabase Hello World
+
+This skill provides automated assistance for supabase hello world tasks.
 
 ## Overview
 Minimal working example demonstrating core Supabase functionality.

@@ -1,16 +1,15 @@
 ---
 name: klingai-rate-limits
 description: |
-  Handle Kling AI rate limits with proper backoff strategies. Use when experiencing 429 errors
-  or building high-throughput systems. Trigger with phrases like 'klingai rate limit',
-  'kling ai 429', 'klingai throttle', 'klingai backoff'.
+  Handle kling ai rate limits with proper backoff strategies. use when experiencing 429 errors or building high-throughput systems. trigger with phrases like 'klingai rate limit', 'kling ai 429', 'klingai throttle', 'klingai backoff'.
 allowed-tools: Read, Write, Edit, Grep
 version: 1.0.0
-license: MIT
 author: Jeremy Longshore <jeremy@intentsolutions.io>
+license: MIT
 ---
-
 # Klingai Rate Limits
+
+This skill provides automated assistance for klingai rate limits tasks.
 
 ## Overview
 
